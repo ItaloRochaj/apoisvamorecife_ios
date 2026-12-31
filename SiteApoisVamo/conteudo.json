@@ -1,0 +1,170 @@
+{
+  "app": "ApoisVamo Recife",
+  "versao": "2026-12-30-sincronizacao-opcional",
+  "atualizacao": "30 de dezembro de 2026",
+  "responsavel": "Italo Cristovao Regis da Rocha",
+  "email": "apoisvamorecife@gmail.com",
+  "siteURL": "https://apoisvamo-recife.cottonalto9.chatgpt.site",
+  "privacidade": [
+    {
+      "id": "responsavel",
+      "titulo": "Quem cuida dos seus dados",
+      "paragrafos": [
+        "Esta política explica como o ApoisVamo Recife trata dados pessoais no aplicativo e neste site. O contato para suporte e para exercer seus direitos é informado nesta página."
+      ]
+    },
+    {
+      "id": "conta",
+      "titulo": "Cadastro, acesso e segurança",
+      "paragrafos": [
+        "Para criar e acessar sua conta, tratamos nome, e-mail, identificador da conta e dados de autenticação. O Firebase Authentication, serviço do Google, realiza o cadastro, o login, a confirmação de e-mail e a recuperação de senha.",
+        "Ao entrar com Google ou Apple, recebemos os dados autorizados pelo provedor, como nome, e-mail e identificador. O Google também pode fornecer a URL da foto de perfil. A Apple permite ocultar seu endereço real usando um e-mail privado. A senha da sua conta Google ou Apple não é fornecida ao app.",
+        "A senha do cadastro por e-mail é enviada ao Firebase para autenticação. Ela não é armazenada pelo app no banco SQLite nem deve ser enviada ao suporte. O SDK gerencia as credenciais da sessão.",
+        "O provedor pode tratar informações técnicas, como endereço IP e dados do software utilizado, para operar a autenticação, proteger as contas e prevenir abusos."
+      ]
+    },
+    {
+      "id": "local",
+      "titulo": "Perfil, fotos e seu guia pessoal",
+      "paragrafos": [
+        "Nome e cidade editados no perfil, foto escolhida, favoritos, avaliações, comentários, roteiros, visitas e interesses são armazenados primeiro neste aparelho. As preferências de aparência e mapas também ficam no aparelho.",
+        "Quando disponível nesta versão, a sincronização é opcional e precisa ser ativada por você em Perfil → Configurações e privacidade → Sincronização. Sem essa ativação, os dados pessoais do guia continuam locais. Com ela, uma cópia de perfil, foto, favoritos, avaliações, comentários, roteiros, visitas e interesses é armazenada em um documento privado da sua conta no Cloud Firestore para acesso em outros aparelhos.",
+        "A sincronização é separada por conta, não torna seus dados públicos e não publica suas avaliações para outros usuários. Não sincroniza o catálogo de lugares, as preferências de aparência/mapas, dados do visitante ou registros antigos sem autoria identificável. A foto escolhida é otimizada e limitada em tamanho, sem gerar um link público de imagem.",
+        "O app usa o seletor de fotos do sistema para acessar a imagem escolhida, sem solicitar acesso geral à sua biblioteca. Quando exibimos a foto fornecida pelo Google, seu aparelho solicita essa imagem ao serviço que a hospeda.",
+        "Ao ativar em um aparelho que já tem informações locais, os itens ausentes são adicionados à nuvem; em conflitos no primeiro acesso, prevalece o item existente na nuvem. Depois, mudanças em itens diferentes são combinadas. Alterações no mesmo campo, foto, avaliação ou roteiro seguem a última sincronização aceita para aquele item. Pode haver perda de uma alteração concorrente do mesmo item; não se trata de edição colaborativa em tempo real.",
+        "Sem conexão, as alterações ficam pendentes no aparelho. O envio é retomado quando possível, ao restabelecer a conexão, voltar ao app ou solicitar a sincronização. O iOS pode suspender o app em segundo plano. Desinstalar o app antes de enviar as alterações pode removê-las.",
+        "Registros compartilhados de versões antigas, cuja autoria não pode ser determinada, são preservados separadamente e não são associados automaticamente à conta atual."
+      ]
+    },
+    {
+      "id": "finalidades",
+      "titulo": "Para que usamos os dados",
+      "paragrafos": [
+        "Usamos os dados necessários para fornecer e administrar sua conta, disponibilizar o perfil e as funções pessoais do guia, proteger o serviço, atender solicitações e cumprir obrigações aplicáveis.",
+        "Para fornecer as funcionalidades solicitadas, o tratamento se fundamenta na execução da relação de serviço e nos procedimentos relacionados ao cadastro. Segurança e prevenção de abusos podem se apoiar em legítimo interesse, observadas a necessidade e os direitos do titular. Obrigações legais são atendidas conforme a legislação aplicável. Quando uma finalidade exigir consentimento, ele será solicitado especificamente e poderá ser revogado.",
+        "Não vendemos dados pessoais. Esta versão do app não integra anúncios, Google Analytics ou Firebase Crashlytics. Se novas finalidades ou ferramentas forem introduzidas, a política e os controles aplicáveis serão atualizados."
+      ]
+    },
+    {
+      "id": "mapas",
+      "titulo": "Mapas e sites externos",
+      "paragrafos": [
+        "O app exibe mapas com Apple MapKit. Ao escolher Como chegar, encaminha o destino ao Apple Mapas ou Google Maps. Nesta versão, o app não solicita a localização precisa do seu aparelho. A localização de partida e suas permissões podem ser tratadas pelo aplicativo de mapas escolhido, conforme a política dele.",
+        "Ao abrir sites, Instagram ou canais dos estabelecimentos, você passa a interagir com serviços externos, sujeitos às próprias políticas. A abertura desses links pode comunicar informações técnicas da conexão ao destino."
+      ]
+    },
+    {
+      "id": "fornecedores",
+      "titulo": "Fornecedores e transferências internacionais",
+      "paragrafos": [
+        "Utilizamos Firebase Authentication e os provedores de login Google e Apple para autenticar e administrar as contas. Quando você ativa a sincronização em uma versão em que ela esteja disponível, utilizamos também Cloud Firestore para guardar a cópia privada dos dados pessoais do guia. Dados também podem ser compartilhados quando houver obrigação legal ou necessidade de proteger direitos, respeitada a legislação aplicável.",
+        "O Firebase informa que seu serviço de Authentication processa dados nos Estados Unidos. Outros provedores também podem tratar dados fora do Brasil. A utilização desses serviços envolve avaliar as garantias contratuais e os mecanismos de transferência internacional aplicáveis previstos na LGPD e nas normas da ANPD. Você pode solicitar informações pelo contato de privacidade."
+      ]
+    },
+    {
+      "id": "retencao",
+      "titulo": "Armazenamento e tempo de conservação",
+      "paragrafos": [
+        "Os dados da conta são mantidos no serviço de autenticação enquanto a conta estiver ativa ou pelo tempo necessário às finalidades e obrigações aplicáveis. O Firebase informa que, após a solicitação de exclusão, a remoção das informações de autenticação de seus sistemas ativos e backups pode levar até 180 dias.",
+        "Os dados locais permanecem no aparelho até a exclusão pelo recurso correspondente, a exclusão da conta neste aparelho ou a remoção do app, sujeita ao funcionamento de backups e restaurações do sistema. Sair da conta não apaga seus dados locais.",
+        "Quando a sincronização estiver ativa, a cópia do Firestore permanece vinculada à conta mesmo se você pausar o envio neste aparelho. A exclusão da conta remove o conteúdo pessoal da cópia ativa e mantém temporariamente um registro técnico mínimo de bloqueio, sem perfil, comentários ou foto, para impedir que outro aparelho com credencial antiga recrie os dados. Esse registro é marcado para expirar em aproximadamente 48 horas e sua remoção depende do processamento da política de retenção do serviço. Backups e restaurações, quando existentes, seguem suas condições operacionais e legais.",
+        "Mensagens enviadas ao suporte são tratadas no canal de e-mail utilizado para atender o pedido e registrar as providências necessárias. Evite enviar dados excessivos. A conservação considera a duração do atendimento, a necessidade de comprovar providências e as obrigações legais aplicáveis."
+      ]
+    },
+    {
+      "id": "direitos",
+      "titulo": "Seus direitos e suas escolhas",
+      "paragrafos": [
+        "Você pode solicitar confirmação do tratamento, acesso, correção, informações sobre compartilhamento, revisão das situações aplicáveis e anonimização, bloqueio ou eliminação de dados desnecessários ou tratados irregularmente. Quando aplicáveis, também pode exercer portabilidade, oposição, revogação do consentimento e os demais direitos previstos na LGPD.",
+        "No app, Perfil → Configurações e privacidade → Baixar meus dados permite exportar as informações locais disponibilizadas pela funcionalidade. A cópia exportada fica sob seu controle e não inclui sua senha.",
+        "Você pode editar informações no perfil ou entrar em contato para exercer seus direitos. Podemos solicitar a confirmação da sua identidade de forma proporcional ao pedido, sem pedir sua senha ou códigos de autenticação. As solicitações são tratadas conforme os prazos e condições da legislação aplicável."
+      ]
+    },
+    {
+      "id": "exclusao",
+      "titulo": "Como excluir a conta",
+      "paragrafos": [
+        "No app, acesse Perfil → Configurações e privacidade → Excluir minha conta. A opção também está disponível na tela de confirmação de e-mail. A exclusão exige confirmação e uma nova autenticação para proteger sua conta.",
+        "Quando a sincronização está disponível, o fluxo de exclusão também substitui o conteúdo pessoal do documento da conta no Firestore pela barreira técnica temporária de exclusão, antes de remover o usuário da autenticação. Se essa etapa não puder ser concluída, o app informa a falha para permitir nova tentativa. Pausar a sincronização não elimina a cópia existente: utilize Excluir minha conta para solicitar sua remoção.",
+        "Após a confirmação da exclusão pelo Firebase, o app remove os registros locais vinculados àquela conta neste aparelho, incluindo foto, roteiros, visitas, favoritos e avaliações. A remoção preserva os dados de outras contas. Se a limpeza local falhar, o app informa a pendência e tenta novamente na próxima abertura.",
+        "A autorização Apple ou Google é revogada no fluxo correspondente. Isso não exclui sua Conta Apple nem sua Conta Google.",
+        "A exclusão não garante a remoção imediata de cópias que permaneçam em outros aparelhos offline, backups do sistema ou arquivos que você tenha exportado ou compartilhado. Dados antigos sem autoria identificável não podem ser associados automaticamente ao pedido. Se precisar de ajuda ou não conseguir acessar sua conta, utilize o contato de suporte."
+      ]
+    },
+    {
+      "id": "protecao",
+      "titulo": "Segurança e proteção de informações",
+      "paragrafos": [
+        "As operações de autenticação usam os SDKs dos provedores e comunicação protegida. O app mantém seus dados locais no armazenamento próprio do aplicativo e separa registros pelo identificador da conta. Nenhum sistema oferece proteção absoluta: mantenha o aparelho e o app atualizados e não compartilhe senhas ou códigos.",
+        "As informações do guia são destinadas à consulta turística e cultural. O app não é direcionado ao público infantil. Solicitações relacionadas a dados de crianças ou adolescentes devem ser encaminhadas ao contato de privacidade para análise e atendimento conforme a legislação aplicável."
+      ]
+    },
+    {
+      "id": "site",
+      "titulo": "Sobre este site e alterações nesta política",
+      "paragrafos": [
+        "Estas páginas fornecem informações de privacidade e suporte, sem formulário de cadastro, publicidade ou ferramentas analíticas adicionadas pelo ApoisVamo Recife. O provedor de hospedagem pode tratar dados técnicos de conexão, como IP e registros de acesso, para entregar as páginas e proteger sua infraestrutura.",
+        "Alterações nesta política serão publicadas com nova data de atualização. Quando houver mudança relevante que exija comunicação ou consentimento, serão adotadas as providências aplicáveis."
+      ]
+    }
+  ],
+  "suporte": [
+    {
+      "id": "acesso",
+      "titulo": "Não consigo entrar",
+      "paragrafos": [
+        "Use o mesmo método usado para criar a conta: e-mail e senha, Google ou Apple. Se entrou com Apple e ocultou o e-mail, sua conta pode usar um endereço privado da Apple.",
+        "Se o problema persistir, informe ao suporte o modelo do aparelho, a versão do iOS e do app e a mensagem de erro. Não envie sua senha nem códigos ou links de autenticação."
+      ]
+    },
+    {
+      "id": "senha",
+      "titulo": "Esqueci minha senha",
+      "paragrafos": [
+        "Para contas criadas com e-mail e senha, toque em Esqueci minha senha na tela de login. Informe o e-mail cadastrado e confira a caixa de entrada e o spam.",
+        "Para Google ou Apple, recupere o acesso pelo próprio provedor. O app não altera a senha desses serviços."
+      ]
+    },
+    {
+      "id": "confirmacao",
+      "titulo": "Não recebi a confirmação de e-mail",
+      "paragrafos": [
+        "Confira se o endereço está correto e procure também no spam. Na tela Confirme seu e-mail, use Reenviar e-mail e aguarde o intervalo indicado. Abra o link mais recente e volte ao app para tocar em Já confirmei meu e-mail.",
+        "Se o endereço foi informado incorretamente, use Usar outra conta para voltar ao login. Entre em contato se precisar corrigir ou excluir o cadastro anterior."
+      ]
+    },
+    {
+      "id": "dados",
+      "titulo": "Meus favoritos não apareceram em outro celular",
+      "paragrafos": [
+        "Se a sincronização estiver disponível nesta versão, acesse Perfil → Configurações e privacidade → Sincronização e ative na mesma conta nos aparelhos desejados. Use Sincronizar agora e confira a conexão. Se o recurso não estiver disponível ou estiver desligado, os dados continuam locais neste aparelho.",
+        "O envio pode ficar pendente sem internet ou enquanto o app está suspenso. Pausar neste aparelho não remove a cópia já enviada. Na troca de conta, somente os dados da conta selecionada são carregados. Não há edição colaborativa em tempo real.",
+        "Para exportar os dados disponíveis no aparelho, acesse Perfil → Configurações e privacidade → Baixar meus dados. Guarde o arquivo em um local seguro. Uma reinstalação pode remover alterações locais que ainda não foram sincronizadas, dependendo dos backups e da restauração do sistema."
+      ]
+    },
+    {
+      "id": "rota",
+      "titulo": "O endereço ou a rota parece incorreto",
+      "paragrafos": [
+        "Confira o nome e o endereço do estabelecimento antes de sair. O app pode indicar pontos aproximados; o aplicativo de mapas escolhido calcula a rota.",
+        "Para informar uma correção, envie o nome do lugar, o campo incorreto e uma fonte atualizada, quando possível. Evite incluir sua localização pessoal em capturas de tela."
+      ]
+    },
+    {
+      "id": "excluir",
+      "titulo": "Quero excluir minha conta",
+      "paragrafos": [
+        "Abra Perfil → Configurações e privacidade → Excluir minha conta. A opção também está disponível antes de confirmar o e-mail. Confirme a operação e autentique-se pelo método da sua conta.",
+        "Se não conseguir entrar, use a recuperação de senha ou contate o suporte. Podemos precisar confirmar sua identidade para atender com segurança."
+      ]
+    },
+    {
+      "id": "privacidade",
+      "titulo": "Quero exercer meus direitos de privacidade",
+      "paragrafos": [
+        "Envie seu pedido ao contato de privacidade informando, de forma objetiva, o que deseja solicitar. Não envie documentos de identificação sem que sejam necessários e solicitados pelo canal de atendimento.",
+        "Você também pode informar problemas de segurança, conteúdo incorreto ou questões relacionadas às imagens e informações dos estabelecimentos pelo mesmo canal."
+      ]
+    }
+  ]
+}
