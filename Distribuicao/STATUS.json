@@ -1,0 +1,36 @@
+{
+  "updatedAt": "2026-12-31T19:56:42.388097-03:00",
+  "scope": "preparacao local; nao e aprovacao Apple",
+  "archiveReleaseTechnical": "concluido_sem_assinatura",
+  "localPreflight": "aprovado_sem_erros",
+  "nativeScreenshots": 5,
+  "screenshotResolution": "1206x2622",
+  "screenshotFormat": "JPEG sem alpha; captura nativa sem edicao",
+  "swiftTests": {
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0
+  },
+  "metadata": "preparado_localmente",
+  "ageRating": "proposta conservadora documentada; nao registrada",
+  "privacyManifestCount": 31,
+  "testflightUploaded": false,
+  "appStoreSubmitted": false,
+  "externalStepsDeferred": [
+    "Apple Developer/equipe/certificado",
+    "conta real de revisao e telefone",
+    "cadastro dos materiais no App Store Connect",
+    "upload e distribuicao TestFlight"
+  ],
+  "remainingContentChecks": {
+    "rights": {
+      "licenca_aberta_declarada_conferir_condicoes_e_procedencia": 32,
+      "licenca_nao_comprovada": 30,
+      "autorizacao_ou_substituicao_pendente": 43,
+      "ilustracao_declarada_no_catalogo": 38
+    },
+    "editorialImagesAgeQuestionnaire": "conferencia final de obras de arte antes de registrar respostas",
+    "realDeviceAndProviderTests": "ver VALIDACAO_FLUXOS.md"
+  },
+  "cleanup": "logout ficticio, status_bar restaurado, sessao encerrada, emulador Auth parado, destino Xcode iPhone18Pro restaurado"
+}
