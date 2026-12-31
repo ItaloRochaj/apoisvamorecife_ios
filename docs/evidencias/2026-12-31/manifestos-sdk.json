@@ -1,0 +1,243 @@
+[
+  {
+    "path": "PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [
+      "NSPrivacyCollectedDataTypeName",
+      "NSPrivacyCollectedDataTypeEmailAddress",
+      "NSPrivacyCollectedDataTypeUserID"
+    ],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "Firebase_FirebaseCore.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "gRPC_grpcppWrapper.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPICategorySystemBootTime"
+    ]
+  },
+  {
+    "path": "GTMSessionFetcher_GTMSessionFetcherCore.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "leveldb_leveldb.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp"
+    ]
+  },
+  {
+    "path": "GoogleSignIn_GoogleSignIn.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [
+      "NSPrivacyCollectedDataTypeName",
+      "NSPrivacyCollectedDataTypeEmailAddress",
+      "NSPrivacyCollectedDataTypePhoneNumber",
+      "NSPrivacyCollectedDataTypeOtherDataTypes",
+      "NSPrivacyCollectedDataTypeCoarseLocation",
+      "NSPrivacyCollectedDataTypeUserID",
+      "NSPrivacyCollectedDataTypeDeviceID",
+      "NSPrivacyCollectedDataTypeOtherUsageData"
+    ],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "nanopb_nanopb.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-AppDelegateSwizzler.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-NSData.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "gRPC_grpcWrapper.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPICategorySystemBootTime"
+    ]
+  },
+  {
+    "path": "Firebase_FirebaseCoreInternal.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "Firebase_FirebaseAuth.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [
+      "NSPrivacyCollectedDataTypeOtherDiagnosticData",
+      "NSPrivacyCollectedDataTypeUserID"
+    ],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "AppAuth_AppAuth.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-Logger.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-Reachability.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "Firebase_FirebaseFirestore.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [
+      "NSPrivacyCollectedDataTypeOtherDiagnosticData"
+    ],
+    "apiCategories": []
+  },
+  {
+    "path": "AppAuth_AppAuthCore.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "gRPC_opensslWrapper.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPICategorySystemBootTime"
+    ]
+  },
+  {
+    "path": "Promises_FBLPromises.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-Network.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp"
+    ]
+  },
+  {
+    "path": "Firebase_FirebaseCoreExtension.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-UserDefaults.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "GoogleUtilities_GoogleUtilities-Environment.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "path": "Frameworks/grpcpp.framework/grpcpp.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp"
+    ]
+  },
+  {
+    "path": "Frameworks/FirebaseFirestoreInternal.framework/FirebaseFirestoreInternal_Privacy.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [
+      "NSPrivacyCollectedDataTypeOtherDiagnosticData"
+    ],
+    "apiCategories": []
+  },
+  {
+    "path": "Frameworks/grpc.framework/grpc.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp"
+    ]
+  },
+  {
+    "path": "Frameworks/openssl_grpc.framework/openssl_grpc.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp"
+    ]
+  },
+  {
+    "path": "Frameworks/absl.framework/xcprivacy.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GTMAppAuth_GTMAppAuth.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "abseil_abslWrapper.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  },
+  {
+    "path": "GoogleSignIn_GoogleSignInSwift.bundle/PrivacyInfo.xcprivacy",
+    "tracking": false,
+    "dataTypes": [],
+    "apiCategories": []
+  }
+]
