@@ -1,0 +1,133 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: br.com.exemplo.ExploreRecife
+Application UI orientation: Portrait
+Application, pid: 44370, label: 'ApoisVamo Recife'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 106.0}}, identifier: 'Mapa', hitPoint: {201.0, 115.0}
+              Button, {{284.7, 66.0}, {40.0, 36.0}}, label: 'Filtrar mapa', hitPoint: {304.7, 84.0}
+              Button, {{340.7, 66.0}, {41.3, 36.0}}, label: 'Lista', hitPoint: {361.3, 84.0}
+              StaticText, {{16.0, 119.7}, {88.0, 40.7}}, label: 'Mapa', hitPoint: {60.0, 140.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 Other, {{0.0, 224.0}, {402.0, 417.0}}, hitPoint: {201.0, 432.5}
+                  Other, {{185.3, 397.3}, {31.3, 34.9}}, label: 'Marco Zero', hitPoint: {201.0, 414.8}
+                  Other, {{300.7, 436.3}, {31.3, 34.9}}, label: 'Parque das Esculturas', hitPoint: {316.3, 453.8}
+                  Other, {{145.0, 274.0}, {31.3, 34.9}}, label: 'Paço do Frevo', hitPoint: {160.7, 291.5}
+                  Other, {{146.3, 342.3}, {31.3, 34.9}}, label: 'Rua do Bom Jesus', hitPoint: {162.0, 359.8}
+                  Other, {{148.3, 251.0}, {31.3, 34.9}}, label: 'Bar Teatro Mamulengo', hitPoint: {164.0, 268.5}
+                  Other, {{164.7, 350.0}, {31.3, 34.9}}, label: 'CAIXA Cultural Recife', hitPoint: {180.3, 367.5}
+                  Other, {{51.7, 363.7}, {31.3, 34.9}}, label: 'Museu de Artes Afro-Brasil Rolando Toro', hitPoint: {67.3, 381.1}
+                  Other, {{151.3, 365.3}, {31.3, 34.9}}, label: 'Palácio do Comércio de Pernambuco', hitPoint: {167.0, 382.8}
+                  Other, {{83.3, 488.0}, {31.3, 34.9}}, label: 'Coletivo Raiz', hitPoint: {99.0, 505.5}
+                  Other, {{225.0, 249.3}, {31.3, 34.9}}, label: 'Cais Rooftop Lounge', hitPoint: {240.7, 266.8}
+                  Other, {{148.3, 306.3}, {31.3, 34.9}}, label: 'Embaixada dos Bonecos Gigantes', hitPoint: {164.0, 323.8}
+                  Other, {{245.7, 132.0}, {31.3, 34.9}}, label: 'Moendo na Laje', hitPoint: {261.3, 149.5}
+                  Other, {{60.7, 365.0}, {31.3, 34.9}}, label: 'Frege Bar e Restaurante', hitPoint: {76.3, 382.5}
+                  Other, {{218.7, 258.3}, {31.3, 34.9}}, label: 'Cais do Sertão', hitPoint: {234.3, 275.8}
+                  Other, {{124.0, 310.3}, {31.3, 34.9}}, label: 'Bênção Mar & Vista', hitPoint: {139.7, 327.8}
+                  Other, {{42.0, 470.0}, {31.3, 34.9}}, label: 'Arte Plural Galeria', hitPoint: {57.7, 487.5}
+                  Other, {{137.7, 247.7}, {31.3, 34.9}}, label: '180Arts', hitPoint: {153.3, 265.1}
+                  Other, {{160.0, 301.3}, {31.3, 34.9}}, label: 'Sinagoga Kahal Zur Israel', hitPoint: {175.7, 318.8}
+                  Other, {{0.0, 224.0}, {402.0, 417.0}}, hitPoint: {201.0, 432.5}
+                   Map, {{0.0, 224.0}, {402.0, 417.0}}, value: {"camera":{"altitu..., hitPoint: {201.0, 432.5}
+                    Other, {{138.5, 267.8}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: '180Arts, 180Arts', hitPoint: {153.5, 282.8}
+                    Other, {{225.7, 269.6}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Cais Rooftop Lounge, Cais Rooftop Lounge', hitPoint: {240.7, 284.6}
+                    Other, {{149.3, 271.0}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Bar Teatro Mamulengo, Bar Teatro Mamulengo', hitPoint: {164.3, 286.0}
+                    Other, {{219.5, 278.3}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Cais do Sertão, Cais do Sertão', hitPoint: {234.5, 293.3}
+                    Other, {{145.9, 294.1}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Paço do Frevo, Paço do Frevo', hitPoint: {160.9, 309.1}
+                    Other, {{161.0, 321.3}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Sinagoga Kahal Zur Israel, Sinagoga Kahal Zur Israel', hitPoint: {176.0, 336.3}
+                    Other, {{149.1, 326.6}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Embaixada dos Bonecos Gigantes, Embaixada dos Bonecos Gigantes', hitPoint: {164.1, 341.6}
+                    Other, {{124.7, 330.5}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Bênção Mar & Vista, Bênção Mar & Vista', hitPoint: {139.7, 345.5}
+                    Other, {{147.1, 362.6}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Rua do Bom Jesus, Rua do Bom Jesus', hitPoint: {162.1, 377.6}
+                    Other, {{165.4, 370.0}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'CAIXA Cultural Recife, CAIXA Cultural Recife', hitPoint: {180.4, 385.0}
+                    Other, {{52.4, 383.8}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Museu de Artes Afro-Brasil Rolando Toro, Museu de Artes Afro-Brasil Rolando Toro', hitPoint: {67.4, 398.8}
+                    Other, {{61.4, 385.3}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Frege Bar e Restaurante, Frege Bar e Restaurante', hitPoint: {76.4, 400.3}
+                    Other, {{152.1, 385.6}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Palácio do Comércio de Pernambuco, Palácio do Comércio de Pernambuco', hitPoint: {167.1, 400.6}
+                    Other, {{186.0, 417.5}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Marco Zero, Marco Zero', hitPoint: {201.0, 432.5}
+                    Other, {{301.5, 456.3}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Parque das Esculturas, Parque das Esculturas', hitPoint: {316.5, 471.3}
+                    Other, {{42.9, 490.2}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Arte Plural Galeria, Arte Plural Galeria', hitPoint: {57.9, 505.2}
+                    Other, {{84.3, 508.0}, {30.0, 30.0}}, identifier: 'VKPointFeature', label: 'Coletivo Raiz, Coletivo Raiz', hitPoint: {99.3, 523.0}
+                   Other, {{0.0, 224.0}, {402.0, 417.0}}, identifier: 'AnnotationContainer', hitPoint: {201.0, 432.5}
+                    Other, {{185.3, 397.3}, {31.3, 34.9}}, label: 'Marco Zero', hitPoint: {201.0, 414.8}
+                    Other, {{300.7, 436.3}, {31.3, 34.9}}, label: 'Parque das Esculturas', hitPoint: {316.3, 453.8}
+                    Other, {{145.0, 274.0}, {31.3, 34.9}}, label: 'Paço do Frevo', hitPoint: {160.7, 291.5}
+                    Other, {{146.3, 342.3}, {31.3, 34.9}}, label: 'Rua do Bom Jesus', hitPoint: {162.0, 359.8}
+                    Other, {{148.3, 251.0}, {31.3, 34.9}}, label: 'Bar Teatro Mamulengo', hitPoint: {164.0, 268.5}
+                    Other, {{164.7, 350.0}, {31.3, 34.9}}, label: 'CAIXA Cultural Recife', hitPoint: {180.3, 367.5}
+                    Other, {{51.7, 363.7}, {31.3, 34.9}}, label: 'Museu de Artes Afro-Brasil Rolando Toro', hitPoint: {67.3, 381.1}
+                    Other, {{151.3, 365.3}, {31.3, 34.9}}, label: 'Palácio do Comércio de Pernambuco', hitPoint: {167.0, 382.8}
+                    Other, {{83.3, 488.0}, {31.3, 34.9}}, label: 'Coletivo Raiz', hitPoint: {99.0, 505.5}
+                    Other, {{225.0, 249.3}, {31.3, 34.9}}, label: 'Cais Rooftop Lounge', hitPoint: {240.7, 266.8}
+                    Other, {{148.3, 306.3}, {31.3, 34.9}}, label: 'Embaixada dos Bonecos Gigantes', hitPoint: {164.0, 323.8}
+                    Other, {{60.7, 365.0}, {31.3, 34.9}}, label: 'Frege Bar e Restaurante', hitPoint: {76.3, 382.5}
+                    Other, {{218.7, 258.3}, {31.3, 34.9}}, label: 'Cais do Sertão', hitPoint: {234.3, 275.8}
+                    Other, {{124.0, 310.3}, {31.3, 34.9}}, label: 'Bênção Mar & Vista', hitPoint: {139.7, 327.8}
+                    Other, {{42.0, 470.0}, {31.3, 34.9}}, label: 'Arte Plural Galeria', hitPoint: {57.7, 487.5}
+                    Other, {{137.7, 247.7}, {31.3, 34.9}}, label: '180Arts', hitPoint: {153.3, 265.1}
+                    Other, {{160.0, 301.3}, {31.3, 34.9}}, label: 'Sinagoga Kahal Zur Israel', hitPoint: {175.7, 318.8}
+                  Link, {{81.0, 620.3}, {28.6, 10.7}}, label: 'Legal', hitPoint: {95.3, 625.6}
+                 ScrollView, {{0.0, 0.0}, {402.0, 224.0}}, hitPoint: {201.0, 112.0}
+                  Other, {{0.0, 0.0}, {402.0, 224.0}}, hitPoint: {201.0, 112.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                  Other, {{0.0, 0.0}, {2689.0, 224.0}}, hitPoint: {201.0, 112.0}
+                   Button, {{20.0, 168.0}, {78.3, 44.0}}, label: 'Aflitos', hitPoint: {59.2, 190.0}
+                   Button, {{106.3, 168.0}, {99.3, 44.0}}, label: 'Apipucos', hitPoint: {156.0, 190.0}
+                   Button, {{213.7, 168.0}, {117.0, 44.0}}, label: 'Boa Viagem', hitPoint: {272.2, 190.0}
+                   Button, {{338.7, 168.0}, {99.3, 44.0}}, label: 'Boa Vista', hitPoint: {370.3, 190.0}
+                  Other, {{0.0, 0.0}, {402.0, 224.0}}, hitPoint: {201.0, 112.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                 CollectionView, {{15.0, 656.0}, {81.0, 82.0}}, hitPoint: {55.5, 697.0}
+                  Cell, {{15.0, 656.0}, {81.0, 82.0}}, hitPoint: {55.5, 697.0}
+                   Other, {{15.0, 656.0}, {81.0, 82.0}}, hitPoint: {55.5, 697.0}
+                    Other, {{15.0, 656.0}, {81.0, 82.0}}, hitPoint: {55.5, 697.0}
+                     Other, {{15.0, 656.0}, {81.0, 82.0}}, hitPoint: {55.5, 697.0}
+                      Other, {{15.0, 656.0}, {81.0, 82.0}}, hitPoint: {55.5, 697.0}
+                       Button, {{15.0, 656.0}, {81.0, 82.0}}, label: 'Marco Zero, imagem 1 de 4', hitPoint: {55.5, 697.0}
+                        Image, {{15.0, 656.0}, {81.0, 82.0}}, label: 'marco0', hitPoint: {55.5, 697.0}
+                  Other, {{63.0, 656.0}, {30.0, 82.0}}, label: 'Barra de rolagem vertical, 4 páginas', value: 0%, hitPoint: {78.0, 697.0}
+                   Other, {{90.0, 728.0}, {3.0, 7.0}}, hitPoint: {91.5, 731.5}
+                  Other, {{63.0, 656.0}, {30.0, 82.0}}, label: 'Barra de rolagem vertical, 4 páginas', value: 0%, hitPoint: {78.0, 697.0}
+                   Other, {{90.0, 728.0}, {3.0, 7.0}}, hitPoint: {91.5, 731.5}
+                 Button, {{21.0, 662.0}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Marco Zero', value: Sem nota. Escolha ..., hitPoint: {43.0, 684.0}
+                 Button, {{110.0, 665.0}, {213.0, 64.0}}, label: 'Marco Zero, Recife Antigo, Ver detalhes', hitPoint: {216.5, 697.0}
+                  StaticText, {{110.0, 665.0}, {90.7, 20.3}}, label: 'Marco Zero', hitPoint: {155.3, 675.2}
+                  StaticText, {{110.0, 690.3}, {80.7, 15.7}}, label: 'Recife Antigo', hitPoint: {150.3, 698.2}
+                  StaticText, {{110.0, 711.0}, {89.7, 18.0}}, label: 'Ver detalhes', hitPoint: {154.8, 720.0}
+                 Button, {{337.3, 672.3}, {49.3, 49.3}}, identifier: 'location.fill', label: 'Como chegar', hitPoint: {362.0, 697.0}
+                 Other, {{36.0, 728.0}, {39.0, 4.0}}, hitPoint: {55.5, 730.0}
+                 Button, {{26.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Explorar', label: 'Explorar', hitPoint: {61.0, 795.0}
+                  StaticText, {{26.0, 758.0}, {70.0, 74.0}}, label: 'Explorar', hitPoint: {61.0, 795.0}
+                  Image, {{48.0, 772.3}, {26.0, 26.0}}, label: 'menuExplorar', hitPoint: {61.0, 785.3}
+                 Button, {{96.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Mapa', label: 'Mapa', Selected, hitPoint: {131.0, 795.0}
+                  StaticText, {{96.0, 758.0}, {70.0, 74.0}}, label: 'Mapa', hitPoint: {131.0, 795.0}
+                  Image, {{118.0, 772.3}, {26.0, 26.0}}, label: 'menuMapa', hitPoint: {131.0, 785.3}
+                 Button, {{166.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Eventos', label: 'Eventos', hitPoint: {201.0, 795.0}
+                  StaticText, {{166.0, 758.0}, {70.0, 74.0}}, label: 'Eventos', hitPoint: {201.0, 795.0}
+                  Image, {{188.0, 772.3}, {26.0, 26.0}}, label: 'menuEventos', hitPoint: {201.0, 785.3}
+                 Button, {{236.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Favoritos', label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  StaticText, {{236.0, 758.0}, {70.0, 74.0}}, label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  Image, {{258.0, 772.3}, {26.0, 26.0}}, label: 'menuFavoritos', hitPoint: {271.0, 785.3}
+                 Button, {{306.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Perfil', label: 'Perfil', hitPoint: {341.0, 795.0}
+                  StaticText, {{306.0, 758.0}, {70.0, 74.0}}, label: 'Perfil', hitPoint: {341.0, 795.0}
+                  Image, {{328.0, 772.3}, {26.0, 26.0}}, label: 'menuPerfil', hitPoint: {341.0, 785.3}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Barra de Ferramentas', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
