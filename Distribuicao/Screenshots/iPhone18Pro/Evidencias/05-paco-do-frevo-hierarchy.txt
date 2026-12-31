@@ -1,0 +1,79 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: br.com.exemplo.ExploreRecife
+Application UI orientation: Portrait
+Application, pid: 44370, label: 'ApoisVamo Recife'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.3, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 0.0}, {402.3, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.3, 102.0}}, hitPoint: {201.0, 51.0}
+                  Other, {{0.0, 0.0}, {402.3, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.3, 102.0}}, hitPoint: {201.0, 51.0}
+                  Other, {{0.0, 0.0}, {402.3, 1768.3}}, hitPoint: {201.0, 437.0}
+                   Button, {{18.0, 112.0}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Paço do Frevo', value: Sem nota. Escolha ..., hitPoint: {40.0, 134.0}
+                   CollectionView, {{0.0, 0.0}, {402.3, 310.0}}, hitPoint: {201.0, 155.0}
+                    Cell, {{0.0, 0.0}, {402.3, 310.0}}, hitPoint: {201.0, 155.0}
+                     Other, {{0.0, 0.0}, {402.3, 310.0}}, hitPoint: {201.0, 155.0}
+                      Other, {{0.0, 0.0}, {402.3, 310.0}}, hitPoint: {201.0, 155.0}
+                       Other, {{0.0, 0.0}, {402.3, 310.0}}, hitPoint: {201.0, 155.0}
+                        Other, {{0.0, 0.0}, {402.3, 310.0}}, hitPoint: {201.0, 155.0}
+                         Other, {{0.0, 0.0}, {402.3, 310.0}}, label: 'Paço do Frevo, imagem 1 de 5', hitPoint: {201.0, 155.0}
+                          Image, {{0.0, 0.0}, {402.3, 310.0}}, label: 'guia_frevo', hitPoint: {201.0, 155.0}
+                    Other, {{369.3, 62.0}, {30.0, 248.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {384.3, 186.0}
+                     Other, {{396.3, 300.0}, {3.0, 7.0}}, hitPoint: {397.8, 303.5}
+                    Other, {{369.3, 62.0}, {30.0, 248.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {384.3, 186.0}
+                     Other, {{396.3, 300.0}, {3.0, 7.0}}, hitPoint: {397.8, 303.5}
+                   StaticText, {{32.7, 324.4}, {71.3, 15.7}}, label: 'Cultura', hitPoint: {68.3, 332.2}
+                   StaticText, {{126.3, 323.7}, {114.7, 18.1}}, label: 'Recife Antigo', hitPoint: {183.7, 332.7}
+                   StaticText, {{20.0, 361.3}, {178.0, 40.7}}, label: 'Paço do Frevo', hitPoint: {109.0, 381.7}
+                   StaticText, {{20.0, 417.0}, {362.3, 90.3}}, label: 'Estandartes, música e passos de dança contam a história do frevo, reconhecido pela UNESCO em 2012 como patrimônio imaterial da humanidade.', hitPoint: {201.2, 462.2}
+                   Button, {{32.0, 522.3}, {338.3, 44.0}}, label: 'Guia de museus e galerias, p. 8', hitPoint: {201.2, 544.3}
+                    StaticText, {{34.0, 535.3}, {213.3, 18.0}}, label: 'Guia de museus e galerias', hitPoint: {140.7, 544.3}
+                    Image, {{34.0, 537.0}, {17.0, 14.3}}, identifier: 'book', label: 'Marcador De Livro', hitPoint: {42.5, 544.2}
+                    StaticText, {{324.0, 537.2}, {23.0, 14.3}}, label: 'p. 8', hitPoint: {335.5, 544.3}
+                    Image, {{356.7, 538.7}, {11.7, 11.3}}, identifier: 'arrow.up.right', label: 'Seta Diagonal Para Cima E Para A Direita', hitPoint: {362.5, 544.3}
+                   Button, {{35.0, 581.3}, {332.3, 48.0}}, label: 'Avaliar e comentar', hitPoint: {201.2, 605.3}
+                    Image, {{37.0, 596.7}, {18.3, 17.3}}, identifier: 'bubble.left', label: 'Comentário À Esquerda', hitPoint: {46.2, 605.3}
+                    StaticText, {{65.3, 596.3}, {132.7, 18.0}}, label: 'Avaliar e comentar', hitPoint: {131.7, 605.3}
+                    Image, {{358.0, 598.0}, {8.3, 14.7}}, identifier: 'chevron.right', label: 'Avançar', hitPoint: {362.2, 605.3}
+                   Image, {{37.0, 661.0}, {20.0, 20.0}}, identifier: 'clock', label: 'Relógio', hitPoint: {47.0, 671.0}
+                   StaticText, {{72.0, 659.3}, {61.3, 18.0}}, label: 'Horários', hitPoint: {102.7, 668.3}
+                   StaticText, {{72.0, 681.3}, {257.7, 38.0}}, label: 'Ter a sex, 10h às 18h. Sáb e dom, 11h às 19h.', hitPoint: {200.8, 700.3}
+                   Image, {{35.0, 747.3}, {24.3, 17.0}}, identifier: 'ticket', label: 'Trailers', hitPoint: {47.2, 755.8}
+                   StaticText, {{72.0, 745.7}, {55.7, 18.0}}, label: 'Entrada', hitPoint: {99.8, 754.7}
+                   StaticText, {{72.0, 767.7}, {166.0, 18.0}}, label: 'R$ 10 inteira · R$ 5 meia', hitPoint: {155.0, 776.7}
+                   StaticText, {{20.0, 815.7}, {108.0, 24.0}}, label: 'Localização', hitPoint: {74.0, 827.7}
+                   Button, {{327.0, 818.7}, {55.3, 18.0}}, label: 'Ampliar', hitPoint: {354.7, 827.7}
+                   StaticText, {{20.0, 854.7}, {220.3, 18.0}}, label: 'Praça do Arsenal da Marinha, 91', hitPoint: {130.2, 863.7}
+                  Other, {{369.0, 62.0}, {30.0, 699.0}}, label: 'Barra de rolagem vertical, 3 páginas', value: 0%, hitPoint: {384.0, 411.5}
+                   Other, {{396.0, 60.7}, {3.0, 324.0}}, hitPoint: {397.5, 222.7}
+                  Other, {{369.0, 62.0}, {30.0, 699.0}}, label: 'Barra de rolagem vertical, 3 páginas', value: 0%, hitPoint: {384.0, 411.5}
+                   Other, {{396.0, 60.7}, {3.0, 324.0}}, hitPoint: {397.5, 222.7}
+                 Button, {{15.0, 68.0}, {44.0, 44.0}}, identifier: 'chevron.left', label: 'Voltar', hitPoint: {37.0, 90.0}
+                 Button, {{291.3, 68.0}, {44.0, 44.0}}, identifier: 'square.and.arrow.up', label: 'Compartilhar', hitPoint: {313.3, 90.0}
+                 Button, {{343.3, 68.0}, {44.0, 44.0}}, identifier: 'heart', label: 'Salvar, Paço do Frevo', hitPoint: {365.3, 90.0}
+                 Button, {{20.0, 773.0}, {362.0, 55.0}}, label: 'Como chegar', hitPoint: {201.0, 800.5}
+                  Image, {{134.7, 791.7}, {17.7, 17.7}}, identifier: 'location.fill', label: 'Serviços De Localização', hitPoint: {143.5, 800.5}
+                  StaticText, {{162.2, 790.3}, {106.3, 20.3}}, label: 'Como chegar', hitPoint: {215.3, 800.5}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Barra de Ferramentas', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}

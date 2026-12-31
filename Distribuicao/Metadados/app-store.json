@@ -1,0 +1,25 @@
+{
+  "status": "preparado_localmente_etapas_externas_adiadas_pelo_responsavel",
+  "locale": "pt-BR",
+  "primaryCategory": "TRAVEL",
+  "secondaryCategory": "FOOD_AND_DRINK",
+  "supportURL": "https://apoisvamo-recife.cottonalto9.chatgpt.site/suporte/",
+  "privacyPolicyURL": "https://apoisvamo-recife.cottonalto9.chatgpt.site/privacidade/",
+  "marketingURL": "https://apoisvamo-recife.cottonalto9.chatgpt.site/",
+  "copyright": "2026 Italo Cristovao Regis da Rocha",
+  "contactName": "Italo Cristovao Regis da Rocha",
+  "contactEmail": "apoisvamorecife@gmail.com",
+  "contactPhone": null,
+  "reviewAccountStatus": "adiado_pelo_responsavel",
+  "pricingProposal": "gratuito; ainda nao configurado no App Store Connect",
+  "releaseProposal": "manual apos revisao; nao publicado",
+  "cloudSyncAdvertised": false,
+  "advertisingIntegrated": false,
+  "publicUserReviews": false,
+  "externalStepsDeferred": [
+    "Apple Developer/equipe/certificado",
+    "conta real de revisao e telefone",
+    "cadastro dos materiais no App Store Connect",
+    "upload e distribuicao TestFlight"
+  ]
+}

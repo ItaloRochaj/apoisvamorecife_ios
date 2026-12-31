@@ -1,0 +1,10 @@
+# Documentação consistente entre macOS, Linux e Windows
+*.md text eol=lf
+*.csv text eol=lf
+
+# Recursos binários não devem receber conversão de fim de linha
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.pdf -text
+*.mp4 -text

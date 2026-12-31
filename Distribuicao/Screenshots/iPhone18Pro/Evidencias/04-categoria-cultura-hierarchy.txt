@@ -1,0 +1,167 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: br.com.exemplo.ExploreRecife
+Application UI orientation: Portrait
+Application, pid: 44370, label: 'ApoisVamo Recife'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 102.0}}, hitPoint: {201.0, 51.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 102.0}}, hitPoint: {201.0, 51.0}
+                  Other, {{0.0, 52.0}, {402.0, 7536.3}}, hitPoint: {201.0, 463.0}
+                   Image, {{21.3, 63.3}, {16.0, 19.7}}, identifier: 'mappin.and.ellipse', label: 'Remover Alfinete Do Mapa', hitPoint: {29.3, 73.2}
+                   StaticText, {{43.7, 66.5}, {151.3, 13.3}}, label: 'PERNAMBUCO · BRASIL', hitPoint: {119.3, 73.2}
+                   StaticText, {{20.0, 89.3}, {179.3, 40.7}}, label: 'Explore Recife.', hitPoint: {109.7, 109.7}
+                   Button, {{337.5, 73.5}, {45.0, 45.0}}, label: 'Abrir meu perfil', hitPoint: {360.0, 96.0}
+                    Image, {{337.5, 73.5}, {45.0, 45.0}}, identifier: 'person.crop.circle.fill', label: 'Conta', hitPoint: {360.0, 96.0}
+                   Image, {{36.0, 161.7}, {16.3, 16.7}}, identifier: 'magnifyingglass', label: 'Buscar', hitPoint: {44.2, 170.0}
+                   TextField, {{62.3, 159.0}, {247.7, 22.0}}, placeholderValue: 'Buscar lugar, bairro ou sabor', hitPoint: {186.2, 170.0}
+                   Button, {{334.0, 146.0}, {48.0, 48.0}}, identifier: 'slider.horizontal.3', label: 'Filtros', hitPoint: {358.0, 170.0}
+                   ScrollView, {{0.0, 210.0}, {402.0, 66.3}}, hitPoint: {201.0, 243.2}
+                    Other, {{0.0, 210.0}, {634.7, 66.3}}, hitPoint: {201.0, 243.2}
+                     Button, {{20.0, 210.0}, {59.0, 66.3}}, label: 'Cultura', Selected, hitPoint: {49.5, 243.2}
+                      StaticText, {{20.0, 210.0}, {59.0, 66.3}}, label: 'Cultura', hitPoint: {49.5, 243.2}
+                      Image, {{25.7, 209.0}, {48.0, 48.0}}, label: 'categoriaCultura', hitPoint: {49.7, 233.0}
+                     Button, {{91.0, 210.0}, {59.0, 66.3}}, label: 'Bares', hitPoint: {120.5, 243.2}
+                      StaticText, {{91.0, 210.0}, {59.0, 66.3}}, label: 'Bares', hitPoint: {120.5, 243.2}
+                      Image, {{97.2, 209.5}, {47.0, 47.0}}, label: 'categoriaBares', hitPoint: {120.7, 233.0}
+                     Button, {{162.0, 210.0}, {59.0, 66.3}}, label: 'Pubs', hitPoint: {191.5, 243.2}
+                      StaticText, {{162.0, 210.0}, {59.0, 66.3}}, label: 'Pubs', hitPoint: {191.5, 243.2}
+                      Image, {{168.2, 209.5}, {47.0, 47.0}}, label: 'categoriaPubs', hitPoint: {191.7, 233.0}
+                     Button, {{233.0, 210.0}, {78.3, 66.3}}, label: 'Restaurantes', hitPoint: {272.2, 243.2}
+                      StaticText, {{233.0, 210.0}, {78.3, 66.3}}, label: 'Restaurantes', hitPoint: {272.2, 243.2}
+                      Image, {{248.5, 209.5}, {47.3, 47.0}}, label: 'categoriaRestaurantes', hitPoint: {272.2, 233.0}
+                     Button, {{323.3, 210.0}, {59.0, 66.3}}, label: 'Galerias', hitPoint: {352.8, 243.2}
+                      StaticText, {{323.3, 210.0}, {59.0, 66.3}}, label: 'Galerias', hitPoint: {352.8, 243.2}
+                      Image, {{329.5, 209.5}, {47.0, 47.0}}, label: 'categoriaGalerias', hitPoint: {353.0, 233.0}
+                     Button, {{394.3, 210.0}, {59.3, 66.3}}, label: 'Ao ar livre', hitPoint: {398.2, 243.2}
+                      StaticText, {{394.3, 210.0}, {59.3, 66.3}}, label: 'Ao ar livre', hitPoint: {398.2, 243.2}
+                      Image, {{400.5, 209.5}, {47.0, 47.0}}, identifier: 'sun.max', label: 'Brilho Mais Alto', hitPoint: {401.2, 233.0}
+                   Other, {{20.0, 292.3}, {362.0, 1268.0}}, hitPoint: {201.0, 583.2}
+                    StaticText, {{20.0, 292.3}, {85.0, 20.3}}, label: '60 lugares', hitPoint: {62.5, 302.5}
+                    Button, {{286.7, 293.3}, {95.3, 18.3}}, label: 'Limpar filtros', hitPoint: {334.3, 302.5}
+                    StaticText, {{20.0, 315.0}, {52.7, 18.0}}, label: 'Cultura', hitPoint: {46.3, 324.0}
+                    CollectionView, {{20.0, 351.3}, {85.0, 90.0}}, hitPoint: {62.5, 396.3}
+                     Cell, {{20.0, 351.3}, {85.0, 90.0}}, hitPoint: {62.5, 396.3}
+                      Other, {{20.0, 351.3}, {85.0, 90.0}}, hitPoint: {62.5, 396.3}
+                       Other, {{20.0, 351.3}, {85.0, 90.0}}, hitPoint: {62.5, 396.3}
+                        Other, {{20.0, 351.3}, {85.0, 90.0}}, hitPoint: {62.5, 396.3}
+                         Other, {{20.0, 351.3}, {85.0, 90.0}}, hitPoint: {62.5, 396.3}
+                          Button, {{20.0, 351.3}, {85.0, 90.0}}, label: 'Paço do Frevo, imagem 1 de 5', hitPoint: {62.5, 396.3}
+                           Image, {{20.0, 351.3}, {85.0, 90.0}}, label: 'guia_frevo', hitPoint: {62.5, 396.3}
+                     Other, {{72.0, 351.3}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 396.3}
+                      Other, {{99.0, 431.3}, {3.0, 7.0}}, hitPoint: {100.5, 434.8}
+                     Other, {{72.0, 351.3}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 396.3}
+                      Other, {{99.0, 431.3}, {3.0, 7.0}}, hitPoint: {100.5, 434.8}
+                    Button, {{26.0, 357.3}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Paço do Frevo', value: Sem nota. Escolha ..., hitPoint: {48.0, 379.3}
+                    Button, {{115.0, 365.3}, {213.0, 62.0}}, label: 'Paço do Frevo, Recife Antigo, Cultura', hitPoint: {221.5, 396.3}
+                     StaticText, {{115.0, 365.3}, {112.0, 20.3}}, label: 'Paço do Frevo', hitPoint: {171.0, 375.5}
+                     StaticText, {{115.0, 389.7}, {91.3, 18.0}}, label: 'Recife Antigo', hitPoint: {160.7, 398.7}
+                     StaticText, {{115.0, 411.7}, {44.3, 15.7}}, label: 'Cultura', hitPoint: {137.2, 419.5}
+                    Button, {{338.0, 374.3}, {44.0, 44.0}}, identifier: 'heart', label: 'Salvar, Paço do Frevo', hitPoint: {360.0, 396.3}
+                    Other, {{38.7, 431.3}, {48.0, 4.0}}, hitPoint: {62.7, 433.3}
+                    CollectionView, {{20.0, 475.7}, {85.0, 90.0}}, hitPoint: {62.5, 520.7}
+                     Cell, {{20.0, 475.7}, {85.0, 90.0}}, hitPoint: {62.5, 520.7}
+                      Other, {{20.0, 475.7}, {85.0, 90.0}}, hitPoint: {62.5, 520.7}
+                       Other, {{20.0, 475.7}, {85.0, 90.0}}, hitPoint: {62.5, 520.7}
+                        Other, {{20.0, 475.7}, {85.0, 90.0}}, hitPoint: {62.5, 520.7}
+                         Other, {{20.0, 475.7}, {85.0, 90.0}}, hitPoint: {62.5, 520.7}
+                          Button, {{20.0, 475.7}, {85.0, 90.0}}, label: 'Cais do Sertão, imagem 1 de 5', hitPoint: {62.5, 520.7}
+                           Image, {{20.0, 475.7}, {85.0, 90.0}}, label: 'cais0', hitPoint: {62.5, 520.7}
+                     Other, {{72.0, 475.7}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 520.7}
+                      Other, {{99.0, 555.7}, {3.0, 7.0}}, hitPoint: {100.5, 559.2}
+                     Other, {{72.0, 475.7}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 520.7}
+                      Other, {{99.0, 555.7}, {3.0, 7.0}}, hitPoint: {100.5, 559.2}
+                    Button, {{26.0, 481.7}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Cais do Sertão', value: Sem nota. Escolha ..., hitPoint: {48.0, 503.7}
+                    Button, {{115.0, 489.7}, {213.0, 62.0}}, label: 'Cais do Sertão, Recife Antigo, Cultura', hitPoint: {221.5, 520.7}
+                     StaticText, {{115.0, 489.7}, {116.0, 20.3}}, label: 'Cais do Sertão', hitPoint: {173.0, 499.8}
+                     StaticText, {{115.0, 514.0}, {91.3, 18.0}}, label: 'Recife Antigo', hitPoint: {160.7, 523.0}
+                     StaticText, {{115.0, 536.0}, {44.3, 15.7}}, label: 'Cultura', hitPoint: {137.2, 543.8}
+                    Button, {{338.0, 498.7}, {44.0, 44.0}}, identifier: 'heart', label: 'Salvar, Cais do Sertão', hitPoint: {360.0, 520.7}
+                    Other, {{38.7, 555.7}, {48.0, 4.0}}, hitPoint: {62.7, 557.7}
+                    CollectionView, {{20.0, 600.0}, {85.0, 90.0}}, hitPoint: {62.5, 645.0}
+                     Cell, {{20.0, 600.0}, {85.0, 90.0}}, hitPoint: {62.5, 645.0}
+                      Other, {{20.0, 600.0}, {85.0, 90.0}}, hitPoint: {62.5, 645.0}
+                       Other, {{20.0, 600.0}, {85.0, 90.0}}, hitPoint: {62.5, 645.0}
+                        Other, {{20.0, 600.0}, {85.0, 90.0}}, hitPoint: {62.5, 645.0}
+                         Other, {{20.0, 600.0}, {85.0, 90.0}}, hitPoint: {62.5, 645.0}
+                          Button, {{20.0, 600.0}, {85.0, 90.0}}, label: 'Cinema São Luiz, imagem 1 de 4', hitPoint: {62.5, 645.0}
+                           Image, {{20.0, 600.0}, {85.0, 90.0}}, label: 'cinema0', hitPoint: {62.5, 645.0}
+                     Other, {{72.0, 600.0}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 4 páginas', value: 0%, hitPoint: {87.0, 645.0}
+                      Other, {{99.0, 680.0}, {3.0, 7.0}}, hitPoint: {100.5, 683.5}
+                     Other, {{72.0, 600.0}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 4 páginas', value: 0%, hitPoint: {87.0, 645.0}
+                      Other, {{99.0, 680.0}, {3.0, 7.0}}, hitPoint: {100.5, 683.5}
+                    Button, {{26.0, 606.0}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Cinema São Luiz', value: Sem nota. Escolha ..., hitPoint: {48.0, 628.0}
+                    Button, {{115.0, 614.0}, {213.0, 62.0}}, label: 'Cinema São Luiz, Boa Vista, Cultura', hitPoint: {221.5, 645.0}
+                     StaticText, {{115.0, 614.0}, {131.3, 20.3}}, label: 'Cinema São Luiz', hitPoint: {180.7, 624.2}
+                     StaticText, {{115.0, 638.3}, {64.7, 18.0}}, label: 'Boa Vista', hitPoint: {147.3, 647.3}
+                     StaticText, {{115.0, 660.3}, {44.3, 15.7}}, label: 'Cultura', hitPoint: {137.2, 668.2}
+                    Button, {{338.0, 623.0}, {44.0, 44.0}}, identifier: 'heart', label: 'Salvar, Cinema São Luiz', hitPoint: {360.0, 645.0}
+                    Other, {{43.0, 680.0}, {39.0, 4.0}}, hitPoint: {62.5, 682.0}
+                    CollectionView, {{20.0, 724.3}, {85.0, 90.0}}, hitPoint: {62.5, 769.3}
+                     Cell, {{20.0, 724.3}, {85.0, 90.0}}, hitPoint: {62.5, 769.3}
+                      Other, {{20.0, 724.3}, {85.0, 90.0}}, hitPoint: {62.5, 769.3}
+                       Other, {{20.0, 724.3}, {85.0, 90.0}}, hitPoint: {62.5, 769.3}
+                        Other, {{20.0, 724.3}, {85.0, 90.0}}, hitPoint: {62.5, 769.3}
+                         Other, {{20.0, 724.3}, {85.0, 90.0}}, hitPoint: {62.5, 769.3}
+                          Button, {{20.0, 724.3}, {85.0, 90.0}}, label: 'Instituto Ricardo Brennand, imagem 1 de 5', hitPoint: {62.5, 769.3}
+                           Image, {{20.0, 724.3}, {85.0, 90.0}}, label: 'irb0', hitPoint: {62.5, 769.3}
+                     Other, {{72.0, 724.3}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 769.3}
+                      Other, {{99.0, 804.3}, {3.0, 7.0}}, hitPoint: {100.5, 807.8}
+                     Other, {{72.0, 724.3}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 769.3}
+                      Other, {{99.0, 804.3}, {3.0, 7.0}}, hitPoint: {100.5, 807.8}
+                    Button, {{26.0, 730.3}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Instituto Ricardo Brennand', value: Sem nota. Escolha ..., hitPoint: {48.0, 752.3}
+                    Button, {{115.0, 727.3}, {213.0, 84.0}}, label: 'Instituto Ricardo Brennand, Várzea, Cultura', hitPoint: {221.5, 769.3}
+                     StaticText, {{115.0, 727.3}, {135.3, 42.3}}, label: 'Instituto Ricardo Brennand', hitPoint: {182.7, 748.5}
+                     StaticText, {{115.0, 773.7}, {47.0, 18.0}}, label: 'Várzea', hitPoint: {138.5, 782.7}
+                     StaticText, {{115.0, 795.7}, {44.3, 15.7}}, label: 'Cultura', hitPoint: {137.2, 803.5}
+                    Button, {{338.0, 747.3}, {44.0, 44.0}}, identifier: 'heart', label: 'Salvar, Instituto Ricardo Brennand', hitPoint: {360.0, 769.3}
+                    Other, {{38.7, 804.3}, {48.0, 4.0}}, hitPoint: {62.7, 806.3}
+                    Button, {{20.0, 848.7}, {85.0, 90.0}}, label: 'Museu da Cidade do Recife, imagem 1 de 1', hitPoint: {62.5, 861.3}
+                     Image, {{20.0, 848.7}, {85.0, 90.0}}, label: 'guia_cidade', hitPoint: {62.5, 861.3}
+                    Button, {{26.0, 854.7}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Museu da Cidade do Recife', value: Sem nota. Escolha ..., hitPoint: {48.0, 864.3}
+                    Button, {{115.0, 851.7}, {213.0, 84.0}}, label: 'Museu da Cidade do Recife, São José, Cultura', hitPoint: {221.5, 862.8}
+                     StaticText, {{115.0, 851.7}, {141.3, 42.3}}, label: 'Museu da Cidade do Recife', hitPoint: {185.7, 862.8}
+                    Button, {{338.0, 871.7}, {44.0, 44.0}}, identifier: 'heart', label: 'Salvar, Museu da Cidade do Recife', hitPoint: {360.0, 872.8}
+                  Other, {{369.0, 62.0}, {30.0, 691.0}}, label: 'Barra de rolagem vertical, 11 páginas', value: 0%, hitPoint: {384.0, 407.5}
+                   Other, {{396.0, 66.0}, {3.0, 77.7}}, hitPoint: {397.5, 104.8}
+                  Other, {{369.0, 62.0}, {30.0, 691.0}}, label: 'Barra de rolagem vertical, 11 páginas', value: 0%, hitPoint: {384.0, 407.5}
+                   Other, {{396.0, 66.0}, {3.0, 77.7}}, hitPoint: {397.5, 104.8}
+                 Button, {{26.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Explorar', label: 'Explorar', Selected, hitPoint: {61.0, 795.0}
+                  StaticText, {{26.0, 758.0}, {70.0, 74.0}}, label: 'Explorar', hitPoint: {61.0, 795.0}
+                  Image, {{48.0, 772.3}, {26.0, 26.0}}, label: 'menuExplorar', hitPoint: {61.0, 785.3}
+                 Button, {{96.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Mapa', label: 'Mapa', hitPoint: {131.0, 795.0}
+                  StaticText, {{96.0, 758.0}, {70.0, 74.0}}, label: 'Mapa', hitPoint: {131.0, 795.0}
+                  Image, {{118.0, 772.3}, {26.0, 26.0}}, label: 'menuMapa', hitPoint: {131.0, 785.3}
+                 Button, {{166.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Eventos', label: 'Eventos', hitPoint: {201.0, 795.0}
+                  StaticText, {{166.0, 758.0}, {70.0, 74.0}}, label: 'Eventos', hitPoint: {201.0, 795.0}
+                  Image, {{188.0, 772.3}, {26.0, 26.0}}, label: 'menuEventos', hitPoint: {201.0, 785.3}
+                 Button, {{236.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Favoritos', label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  StaticText, {{236.0, 758.0}, {70.0, 74.0}}, label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  Image, {{258.0, 772.3}, {26.0, 26.0}}, label: 'menuFavoritos', hitPoint: {271.0, 785.3}
+                 Button, {{306.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Perfil', label: 'Perfil', hitPoint: {341.0, 795.0}
+                  StaticText, {{306.0, 758.0}, {70.0, 74.0}}, label: 'Perfil', hitPoint: {341.0, 795.0}
+                  Image, {{328.0, 772.3}, {26.0, 26.0}}, label: 'menuPerfil', hitPoint: {341.0, 785.3}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Barra de Ferramentas', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}

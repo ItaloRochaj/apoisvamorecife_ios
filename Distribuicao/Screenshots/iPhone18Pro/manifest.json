@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-31",
+  "device": "iPhone 18 Pro",
+  "simulatorUUID": "CA91C51C-3D5A-43C6-B57F-0FD4F0C8F091",
+  "os": "iOS 27.2",
+  "captureMethod": "xcrun simctl io <UUID> screenshot --type=jpeg",
+  "format": "JPEG",
+  "width": 1206,
+  "height": 2622,
+  "hasAlpha": false,
+  "edited": false,
+  "account": "Conta fictícia Viajante Recife, autenticada exclusivamente no Firebase Auth Emulator local; nenhuma conta real.",
+  "interface": "Interface, conteúdo e funcionalidades reais do app; etiqueta QA ocultada apenas para captura em Debug, sem mudanças em funcionalidades.",
+  "statusBar": "09:41 e bateria 100% por override nativo do simulador",
+  "screenshots": [
+    {
+      "screenname": "Explorar Recife",
+      "file": "03-explorar-recife.jpg",
+      "sourceScreenshotPath": "/Users/italo.rocha/Downloads/ExploreRecife-SwiftUI/Distribuicao/Screenshots/iPhone18Pro/03-explorar-recife.jpg",
+      "sourceHierarchyPath": "/var/folders/cn/rrlgqcrn68d2q5tqc78cm_x00000gn/T/ActionArtifacts/767490BD-5C04-45F6-BC8E-954B2ADED9BA/DeviceInteractionSynthesize/Screenshots Recife31Dez-19_52_18_211-hierarchy.txt",
+      "tela": "Home Explorar com fotografias culturais",
+      "width": 1206,
+      "height": 2622,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "hierarchyEvidenceFile": "Evidencias/03-explorar-recife-hierarchy.txt"
+    },
+    {
+      "screenname": "Categoria Cultura",
+      "file": "04-categoria-cultura.jpg",
+      "sourceScreenshotPath": "/Users/italo.rocha/Downloads/ExploreRecife-SwiftUI/Distribuicao/Screenshots/iPhone18Pro/04-categoria-cultura.jpg",
+      "sourceHierarchyPath": "/var/folders/cn/rrlgqcrn68d2q5tqc78cm_x00000gn/T/ActionArtifacts/767490BD-5C04-45F6-BC8E-954B2ADED9BA/DeviceInteractionSynthesize/Screenshots Recife31Dez-19_50_19_527-hierarchy.txt",
+      "tela": "Lista filtrada de lugares culturais",
+      "width": 1206,
+      "height": 2622,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "hierarchyEvidenceFile": "Evidencias/04-categoria-cultura-hierarchy.txt"
+    },
+    {
+      "screenname": "Paço do Frevo",
+      "file": "05-paco-do-frevo.jpg",
+      "sourceScreenshotPath": "/Users/italo.rocha/Downloads/ExploreRecife-SwiftUI/Distribuicao/Screenshots/iPhone18Pro/05-paco-do-frevo.jpg",
+      "sourceHierarchyPath": "/var/folders/cn/rrlgqcrn68d2q5tqc78cm_x00000gn/T/ActionArtifacts/767490BD-5C04-45F6-BC8E-954B2ADED9BA/DeviceInteractionSynthesize/Screenshots Recife31Dez-19_50_46_469-hierarchy.txt",
+      "tela": "Ficha de lugar com foto, descrição, horários e Como chegar",
+      "width": 1206,
+      "height": 2622,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "hierarchyEvidenceFile": "Evidencias/05-paco-do-frevo-hierarchy.txt"
+    },
+    {
+      "screenname": "Favoritos",
+      "file": "06-favoritos.jpg",
+      "sourceScreenshotPath": "/Users/italo.rocha/Downloads/ExploreRecife-SwiftUI/Distribuicao/Screenshots/iPhone18Pro/06-favoritos.jpg",
+      "sourceHierarchyPath": "/var/folders/cn/rrlgqcrn68d2q5tqc78cm_x00000gn/T/ActionArtifacts/767490BD-5C04-45F6-BC8E-954B2ADED9BA/DeviceInteractionSynthesize/Screenshots Recife31Dez-19_51_19_705-hierarchy.txt",
+      "tela": "Favoritos Paço do Frevo e Cais do Sertão adicionados pela UI",
+      "width": 1206,
+      "height": 2622,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "hierarchyEvidenceFile": "Evidencias/06-favoritos-hierarchy.txt"
+    },
+    {
+      "screenname": "Mapa Recife",
+      "file": "07-mapa-recife.jpg",
+      "sourceScreenshotPath": "/Users/italo.rocha/Downloads/ExploreRecife-SwiftUI/Distribuicao/Screenshots/iPhone18Pro/07-mapa-recife.jpg",
+      "sourceHierarchyPath": "/var/folders/cn/rrlgqcrn68d2q5tqc78cm_x00000gn/T/ActionArtifacts/767490BD-5C04-45F6-BC8E-954B2ADED9BA/DeviceInteractionSynthesize/Screenshots Recife31Dez-19_51_35_318-hierarchy.txt",
+      "tela": "Mapa com lugares reais do catálogo e Marco Zero selecionado",
+      "width": 1206,
+      "height": 2622,
+      "format": "JPEG",
+      "hasAlpha": false,
+      "hierarchyEvidenceFile": "Evidencias/07-mapa-recife-hierarchy.txt"
+    }
+  ],
+  "auxiliaryEvidence": [
+    "Evidencias/01-onboarding.png",
+    "Evidencias/02-login.png"
+  ]
+}

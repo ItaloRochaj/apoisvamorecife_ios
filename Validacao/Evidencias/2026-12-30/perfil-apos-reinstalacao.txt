@@ -1,0 +1,96 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: br.com.exemplo.ExploreRecife
+Application UI orientation: Portrait
+Application, pid: 30295, label: 'ApoisVamo Recife'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 106.0}}, identifier: 'Perfil', hitPoint: {201.0, 115.0}
+              Other, {{342.7, 66.0}, {39.3, 36.0}}, hitPoint: {362.3, 84.0}
+               Other, {{342.7, 66.0}, {39.3, 36.0}}, hitPoint: {362.3, 84.0}
+                Button, {{342.7, 66.0}, {39.3, 36.0}}, identifier: 'gearshape', label: 'Configurações', hitPoint: {362.3, 84.0}
+              StaticText, {{16.0, 119.7}, {82.7, 40.7}}, label: 'Perfil', hitPoint: {57.3, 140.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 168.0}, {402.0, 778.7}}, hitPoint: {201.0, 521.0}
+                   StaticText, {{96.0, 193.8}, {116.3, 24.0}}, label: 'Pessoa B QA', hitPoint: {154.2, 205.8}
+                   StaticText, {{100.3, 224.1}, {87.0, 18.0}}, label: 'Recife, PE', hitPoint: {143.8, 233.1}
+                   Button, {{315.7, 201.0}, {68.3, 34.3}}, label: 'Editar', hitPoint: {349.8, 218.2}
+                   Button, {{18.0, 288.0}, {121.7, 42.3}}, label: '0, Favoritos', hitPoint: {78.8, 309.2}
+                    Image, {{61.0, 292.3}, {16.7, 15.3}}, identifier: 'heart.fill', label: 'Gostei', hitPoint: {69.3, 300.0}
+                    StaticText, {{85.7, 288.0}, {13.0, 24.0}}, label: '0', hitPoint: {92.2, 300.0}
+                    StaticText, {{53.1, 316.0}, {51.7, 14.3}}, label: 'Favoritos', hitPoint: {78.9, 323.2}
+                   Button, {{140.0, 288.0}, {122.0, 42.3}}, label: '0, Visitados', hitPoint: {201.0, 309.2}
+                    Image, {{183.7, 290.3}, {16.0, 19.7}}, identifier: 'mappin.and.ellipse', label: 'Remover Alfinete Do Mapa', hitPoint: {191.7, 300.2}
+                    StaticText, {{206.8, 288.0}, {13.0, 24.0}}, label: '0', hitPoint: {213.3, 300.0}
+                    StaticText, {{174.8, 316.0}, {52.3, 14.3}}, label: 'Visitados', hitPoint: {201.0, 323.2}
+                   Button, {{262.3, 288.0}, {121.7, 42.3}}, label: '0, Avaliações', hitPoint: {323.2, 309.2}
+                    Image, {{304.3, 291.0}, {18.7, 18.0}}, identifier: 'star.fill', label: 'Favorito', hitPoint: {313.7, 300.0}
+                    StaticText, {{330.6, 288.0}, {13.0, 24.0}}, label: '0', hitPoint: {337.1, 300.0}
+                    StaticText, {{293.1, 316.0}, {60.0, 14.3}}, label: 'Avaliações', hitPoint: {323.1, 323.2}
+                   StaticText, {{18.0, 368.3}, {125.7, 24.0}}, label: 'Meus roteiros', hitPoint: {80.8, 380.3}
+                   Button, {{324.3, 371.3}, {59.7, 18.0}}, label: 'Criar', hitPoint: {354.2, 380.3}
+                    StaticText, {{324.3, 371.3}, {59.7, 18.0}}, label: 'Criar', hitPoint: {354.2, 380.3}
+                    Image, {{326.3, 374.0}, {12.7, 12.7}}, identifier: 'plus', label: 'Adicionar', hitPoint: {332.7, 380.3}
+                   Button, {{18.0, 404.3}, {366.0, 135.0}}, label: 'Criar meu primeiro roteiro', hitPoint: {201.0, 471.8}
+                    Image, {{18.0, 342.3}, {366.0, 259.0}}, label: 'rua0', hitPoint: {201.0, 471.8}
+                    StaticText, {{18.0, 404.3}, {366.0, 135.0}}, label: 'Criar meu primeiro roteiro', hitPoint: {201.0, 471.8}
+                    Image, {{35.3, 504.7}, {17.3, 17.3}}, identifier: 'plus.circle.fill', label: 'Adicionar', hitPoint: {44.0, 513.3}
+                   StaticText, {{18.0, 561.3}, {148.0, 24.0}}, label: 'Meu passaporte', hitPoint: {92.0, 573.3}
+                   Button, {{315.3, 564.3}, {68.7, 18.0}}, label: 'Ver todos', hitPoint: {349.7, 573.3}
+                   StaticText, {{30.0, 610.5}, {274.3, 38.0}}, label: 'Registre sua primeira visita para ganhar um selo.', hitPoint: {167.2, 629.5}
+                   Button, {{327.0, 609.3}, {45.0, 40.3}}, label: 'Registrar visita', hitPoint: {349.5, 629.5}
+                    Image, {{341.3, 616.0}, {16.3, 16.3}}, identifier: 'plus', label: 'Adicionar', hitPoint: {349.5, 624.2}
+                    StaticText, {{332.3, 636.0}, {34.3, 8.7}}, label: 'Adicionar', hitPoint: {349.5, 640.3}
+                   StaticText, {{18.0, 688.3}, {83.7, 24.0}}, label: 'Meu guia', hitPoint: {59.8, 700.3}
+                   Button, {{34.0, 750.3}, {334.0, 36.0}}, label: 'Meus interesses', hitPoint: {201.0, 768.3}
+                    StaticText, {{36.0, 758.2}, {151.0, 20.3}}, label: 'Meus interesses', hitPoint: {111.5, 768.3}
+                    Image, {{36.0, 761.3}, {17.0, 14.3}}, identifier: 'slider.horizontal.3', label: 'Editar', hitPoint: {44.5, 768.5}
+                    Image, {{361.3, 763.0}, {6.0, 10.3}}, identifier: 'chevron.right', label: 'Avançar', hitPoint: {364.3, 768.2}
+                   Button, {{34.0, 810.7}, {334.0, 36.0}}, label: 'Configurações e privacidade', hitPoint: {201.0, 828.7}
+                    StaticText, {{35.3, 818.3}, {245.0, 20.3}}, label: 'Configurações e privacidade', hitPoint: {157.8, 828.5}
+                    Image, {{35.3, 819.7}, {18.0, 18.0}}, identifier: 'gearshape', label: 'Forma De Engrenagem', hitPoint: {44.3, 828.7}
+                    Image, {{361.3, 823.3}, {6.0, 10.3}}, identifier: 'chevron.right', label: 'Avançar', hitPoint: {364.3, 828.5}
+                  Other, {{369.0, 116.0}, {30.0, 637.0}}, label: 'Barra de rolagem vertical, 2 páginas', value: 0%, hitPoint: {384.0, 434.5}
+                   Other, {{396.0, 119.0}, {3.0, 516.7}}, hitPoint: {397.5, 377.3}
+                  Other, {{369.0, 116.0}, {30.0, 637.0}}, label: 'Barra de rolagem vertical, 2 páginas', value: 0%, hitPoint: {384.0, 434.5}
+                   Other, {{396.0, 119.0}, {3.0, 516.7}}, hitPoint: {397.5, 377.3}
+                 Button, {{26.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Explorar', label: 'Explorar', hitPoint: {61.0, 795.0}
+                  StaticText, {{26.0, 758.0}, {70.0, 74.0}}, label: 'Explorar', hitPoint: {61.0, 795.0}
+                  Image, {{48.0, 772.3}, {26.0, 26.0}}, label: 'menuExplorar', hitPoint: {61.0, 785.3}
+                 Button, {{96.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Mapa', label: 'Mapa', hitPoint: {131.0, 795.0}
+                  StaticText, {{96.0, 758.0}, {70.0, 74.0}}, label: 'Mapa', hitPoint: {131.0, 795.0}
+                  Image, {{118.0, 772.3}, {26.0, 26.0}}, label: 'menuMapa', hitPoint: {131.0, 785.3}
+                 Button, {{166.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Eventos', label: 'Eventos', hitPoint: {201.0, 795.0}
+                  StaticText, {{166.0, 758.0}, {70.0, 74.0}}, label: 'Eventos', hitPoint: {201.0, 795.0}
+                  Image, {{188.0, 772.3}, {26.0, 26.0}}, label: 'menuEventos', hitPoint: {201.0, 785.3}
+                 Button, {{236.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Favoritos', label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  StaticText, {{236.0, 758.0}, {70.0, 74.0}}, label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  Image, {{258.0, 772.3}, {26.0, 26.0}}, label: 'menuFavoritos', hitPoint: {271.0, 785.3}
+                 Button, {{306.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Perfil', label: 'Perfil', Selected, hitPoint: {341.0, 795.0}
+                  StaticText, {{306.0, 758.0}, {70.0, 74.0}}, label: 'Perfil', hitPoint: {341.0, 795.0}
+                  Image, {{328.0, 772.3}, {26.0, 26.0}}, label: 'menuPerfil', hitPoint: {341.0, 785.3}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Barra de Ferramentas', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+      StaticText, {{8.0, 62.0}, {68.7, 25.3}}, identifier: 'ambiente-qa-local', label: 'QA LOCAL', hitPoint: {42.3, 74.7}

@@ -1,0 +1,48 @@
+# macOS e arquivos pessoais do Xcode
+.DS_Store
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Produtos regeneráveis
+DerivedData/
+build/
+.build/
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+__pycache__/
+*.pyc
+node_modules/
+*.log
+.firebase/
+firebase-export-*/
+auth_export/
+firestore_export/
+
+# Configuração local e credenciais: manter fora do histórico
+.local/
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*service-account*.json
+*serviceAccount*.json
+ExploreRecife/Recursos/GoogleService-Info.plist
+
+# Metadados locais do publicador do site; os arquivos portáveis são versionados
+SiteApoisVamo/.git/
+SiteApoisVamo/.openai/
+
+# Relatórios selecionados ficam preservados em docs/evidencias/
+Distribuicao/Arquivos/
+Distribuicao/Logs/
+Distribuicao/Exportacao/
+Distribuicao/*.zip

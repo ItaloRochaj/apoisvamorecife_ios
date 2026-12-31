@@ -1,0 +1,93 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: br.com.exemplo.ExploreRecife
+Application UI orientation: Portrait
+Application, pid: 44370, label: 'ApoisVamo Recife'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 106.0}}, identifier: 'Favoritos', hitPoint: {201.0, 115.0}
+              StaticText, {{16.0, 119.7}, {146.3, 40.7}}, label: 'Favoritos', hitPoint: {89.2, 140.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 102.0}}, hitPoint: {201.0, 51.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 168.0}, {402.0, 241.0}}, hitPoint: {201.0, 288.5}
+                   Other, {{20.0, 177.0}, {362.0, 214.3}}, hitPoint: {201.0, 284.2}
+                    CollectionView, {{20.0, 177.0}, {85.0, 90.0}}, hitPoint: {62.5, 222.0}
+                     Cell, {{20.0, 177.0}, {85.0, 90.0}}, hitPoint: {62.5, 222.0}
+                      Other, {{20.0, 177.0}, {85.0, 90.0}}, hitPoint: {62.5, 222.0}
+                       Other, {{20.0, 177.0}, {85.0, 90.0}}, hitPoint: {62.5, 222.0}
+                        Other, {{20.0, 177.0}, {85.0, 90.0}}, hitPoint: {62.5, 222.0}
+                         Other, {{20.0, 177.0}, {85.0, 90.0}}, hitPoint: {62.5, 222.0}
+                          Button, {{20.0, 177.0}, {85.0, 90.0}}, label: 'Paço do Frevo, imagem 1 de 5', hitPoint: {62.5, 222.0}
+                           Image, {{20.0, 177.0}, {85.0, 90.0}}, label: 'guia_frevo', hitPoint: {62.5, 222.0}
+                     Other, {{72.0, 177.0}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 222.0}
+                      Other, {{99.0, 257.0}, {3.0, 7.0}}, hitPoint: {100.5, 260.5}
+                     Other, {{72.0, 177.0}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 222.0}
+                      Other, {{99.0, 257.0}, {3.0, 7.0}}, hitPoint: {100.5, 260.5}
+                    Button, {{26.0, 183.0}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Paço do Frevo', value: Sem nota. Escolha ..., hitPoint: {48.0, 205.0}
+                    Button, {{115.0, 191.0}, {213.0, 62.0}}, label: 'Paço do Frevo, Recife Antigo, Cultura', hitPoint: {221.5, 222.0}
+                     StaticText, {{115.0, 191.0}, {112.0, 20.3}}, label: 'Paço do Frevo', hitPoint: {171.0, 201.2}
+                     StaticText, {{115.0, 215.3}, {91.3, 18.0}}, label: 'Recife Antigo', hitPoint: {160.7, 224.3}
+                     StaticText, {{115.0, 237.3}, {44.3, 15.7}}, label: 'Cultura', hitPoint: {137.2, 245.2}
+                    Button, {{338.0, 200.0}, {44.0, 44.0}}, identifier: 'heart.fill', label: 'Remover dos favoritos, Paço do Frevo', hitPoint: {360.0, 222.0}
+                    Other, {{38.7, 257.0}, {48.0, 4.0}}, hitPoint: {62.7, 259.0}
+                    CollectionView, {{20.0, 301.3}, {85.0, 90.0}}, hitPoint: {62.5, 346.3}
+                     Cell, {{20.0, 301.3}, {85.0, 90.0}}, hitPoint: {62.5, 346.3}
+                      Other, {{20.0, 301.3}, {85.0, 90.0}}, hitPoint: {62.5, 346.3}
+                       Other, {{20.0, 301.3}, {85.0, 90.0}}, hitPoint: {62.5, 346.3}
+                        Other, {{20.0, 301.3}, {85.0, 90.0}}, hitPoint: {62.5, 346.3}
+                         Other, {{20.0, 301.3}, {85.0, 90.0}}, hitPoint: {62.5, 346.3}
+                          Button, {{20.0, 301.3}, {85.0, 90.0}}, label: 'Cais do Sertão, imagem 1 de 5', hitPoint: {62.5, 346.3}
+                           Image, {{20.0, 301.3}, {85.0, 90.0}}, label: 'cais0', hitPoint: {62.5, 346.3}
+                     Other, {{72.0, 301.3}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 346.3}
+                      Other, {{99.0, 381.3}, {3.0, 7.0}}, hitPoint: {100.5, 384.8}
+                     Other, {{72.0, 301.3}, {30.0, 90.0}}, label: 'Barra de rolagem vertical, 5 páginas', value: 0%, hitPoint: {87.0, 346.3}
+                      Other, {{99.0, 381.3}, {3.0, 7.0}}, hitPoint: {100.5, 384.8}
+                    Button, {{26.0, 307.3}, {44.0, 44.0}}, identifier: 'star', label: 'Avaliar Cais do Sertão', value: Sem nota. Escolha ..., hitPoint: {48.0, 329.3}
+                    Button, {{115.0, 315.3}, {213.0, 62.0}}, label: 'Cais do Sertão, Recife Antigo, Cultura', hitPoint: {221.5, 346.3}
+                     StaticText, {{115.0, 315.3}, {116.0, 20.3}}, label: 'Cais do Sertão', hitPoint: {173.0, 325.5}
+                     StaticText, {{115.0, 339.7}, {91.3, 18.0}}, label: 'Recife Antigo', hitPoint: {160.7, 348.7}
+                     StaticText, {{115.0, 361.7}, {44.3, 15.7}}, label: 'Cultura', hitPoint: {137.2, 369.5}
+                    Button, {{338.0, 324.3}, {44.0, 44.0}}, identifier: 'heart.fill', label: 'Remover dos favoritos, Cais do Sertão', hitPoint: {360.0, 346.3}
+                    Other, {{38.7, 381.3}, {48.0, 4.0}}, hitPoint: {62.7, 383.3}
+                  Other, {{369.0, 116.0}, {30.0, 637.0}}, label: 'Barra de rolagem vertical, 1 página', value: 0%, hitPoint: {384.0, 434.5}
+                   Other, {{396.0, 463.0}, {3.0, 287.0}}, hitPoint: {397.5, 606.5}
+                  Other, {{369.0, 116.0}, {30.0, 637.0}}, label: 'Barra de rolagem vertical, 1 página', value: 0%, hitPoint: {384.0, 434.5}
+                   Other, {{396.0, 463.0}, {3.0, 287.0}}, hitPoint: {397.5, 606.5}
+                 Button, {{26.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Explorar', label: 'Explorar', hitPoint: {61.0, 795.0}
+                  StaticText, {{26.0, 758.0}, {70.0, 74.0}}, label: 'Explorar', hitPoint: {61.0, 795.0}
+                  Image, {{48.0, 772.3}, {26.0, 26.0}}, label: 'menuExplorar', hitPoint: {61.0, 785.3}
+                 Button, {{96.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Mapa', label: 'Mapa', hitPoint: {131.0, 795.0}
+                  StaticText, {{96.0, 758.0}, {70.0, 74.0}}, label: 'Mapa', hitPoint: {131.0, 795.0}
+                  Image, {{118.0, 772.3}, {26.0, 26.0}}, label: 'menuMapa', hitPoint: {131.0, 785.3}
+                 Button, {{166.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Eventos', label: 'Eventos', hitPoint: {201.0, 795.0}
+                  StaticText, {{166.0, 758.0}, {70.0, 74.0}}, label: 'Eventos', hitPoint: {201.0, 795.0}
+                  Image, {{188.0, 772.3}, {26.0, 26.0}}, label: 'menuEventos', hitPoint: {201.0, 785.3}
+                 Button, {{236.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Favoritos', label: 'Favoritos', Selected, hitPoint: {271.0, 795.0}
+                  StaticText, {{236.0, 758.0}, {70.0, 74.0}}, label: 'Favoritos', hitPoint: {271.0, 795.0}
+                  Image, {{258.0, 772.3}, {26.0, 26.0}}, label: 'menuFavoritos', hitPoint: {271.0, 785.3}
+                 Button, {{306.0, 758.0}, {70.0, 74.0}}, identifier: 'aba-Perfil', label: 'Perfil', hitPoint: {341.0, 795.0}
+                  StaticText, {{306.0, 758.0}, {70.0, 74.0}}, label: 'Perfil', hitPoint: {341.0, 795.0}
+                  Image, {{328.0, 772.3}, {26.0, 26.0}}, label: 'menuPerfil', hitPoint: {341.0, 785.3}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Barra de Ferramentas', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}

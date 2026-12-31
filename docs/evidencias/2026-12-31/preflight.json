@@ -1,0 +1,643 @@
+{
+  "generatedAt": "2026-12-31T19:56:40.241103-03:00",
+  "scope": "preflight local; não é validação ou aprovação da Apple",
+  "archive": "/Users/italo.rocha/Downloads/ExploreRecife-SwiftUI/Distribuicao/Arquivos/ApoisVamoRecife-SemAssinatura.xcarchive",
+  "localChecksPassed": true,
+  "appleValidationCompleted": false,
+  "uploadedToTestFlight": false,
+  "checks": {
+    "nome.txt": {
+      "characters": 16,
+      "limit": 30,
+      "valid": true
+    },
+    "subtitulo.txt": {
+      "characters": 30,
+      "limit": 30,
+      "valid": true
+    },
+    "palavras-chave.txt": {
+      "characters": 84,
+      "limit": 100,
+      "valid": true
+    },
+    "texto-promocional.txt": {
+      "characters": 130,
+      "limit": 170,
+      "valid": true
+    },
+    "descricao.txt": {
+      "characters": 1618,
+      "limit": 4000,
+      "valid": true
+    },
+    "artifact": {
+      "CFBundleDisplayName": "ApoisVamo Recife",
+      "CFBundleIdentifier": "br.com.exemplo.ExploreRecife",
+      "CFBundleShortVersionString": "1.2",
+      "CFBundleVersion": "2",
+      "MinimumOSVersion": "17.0",
+      "UIDeviceFamily": [
+        1
+      ],
+      "CFBundleSupportedPlatforms": [
+        "iPhoneOS"
+      ],
+      "ITSAppUsesNonExemptEncryption": false
+    },
+    "firebaseBundleMatches": true,
+    "googleCallbackMatches": true,
+    "productionProject": true,
+    "userDefaultsReason": true,
+    "privacyManifestCount": 31,
+    "sdkPrivacyDeclarations": [
+      {
+        "path": "PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "CA92.1"
+              ]
+            }
+          ],
+          "NSPrivacyCollectedDataTypes": [
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeName",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeEmailAddress",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeUserID",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Firebase_FirebaseCore.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "CA92.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "gRPC_grpcppWrapper.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            },
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "35F9.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "GTMSessionFetcher_GTMSessionFetcherCore.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "CA92.1"
+              ]
+            }
+          ],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": []
+        }
+      },
+      {
+        "path": "leveldb_leveldb.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "GoogleSignIn_GoogleSignIn.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeName",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeEmailAddress",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypePhoneNumber",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherDataTypes",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality",
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeCoarseLocation",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeUserID",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality",
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeDeviceID",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherUsageData",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            }
+          ],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPITypeReasons": [
+                "CA92.1"
+              ],
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults"
+            }
+          ]
+        }
+      },
+      {
+        "path": "nanopb_nanopb.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyAccessedAPITypes": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": []
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-AppDelegateSwizzler.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-NSData.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "gRPC_grpcWrapper.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            },
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "35F9.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Firebase_FirebaseCoreInternal.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "1C8F.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Firebase_FirebaseAuth.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherDiagnosticData",
+              "NSPrivacyCollectedDataTypeLinked": false,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            },
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeUserID",
+              "NSPrivacyCollectedDataTypeLinked": true,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAppFunctionality"
+              ]
+            }
+          ],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "CA92.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "AppAuth_AppAuth.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyAccessedAPITypes": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyTracking": false
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-Logger.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-Reachability.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "Firebase_FirebaseFirestore.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherDiagnosticData",
+              "NSPrivacyCollectedDataTypeLinked": false,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            }
+          ],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "AppAuth_AppAuthCore.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyAccessedAPITypes": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyTracking": false
+        }
+      },
+      {
+        "path": "gRPC_opensslWrapper.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            },
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "35F9.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Promises_FBLPromises.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyAccessedAPITypes": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": []
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-Network.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Firebase_FirebaseCoreExtension.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-UserDefaults.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "1C8F.1",
+                "C56D.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "GoogleUtilities_GoogleUtilities-Environment.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C56D.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Frameworks/grpcpp.framework/grpcpp.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Frameworks/FirebaseFirestoreInternal.framework/FirebaseFirestoreInternal_Privacy.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyCollectedDataTypes": [
+            {
+              "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherDiagnosticData",
+              "NSPrivacyCollectedDataTypeLinked": false,
+              "NSPrivacyCollectedDataTypeTracking": false,
+              "NSPrivacyCollectedDataTypePurposes": [
+                "NSPrivacyCollectedDataTypePurposeAnalytics"
+              ]
+            }
+          ],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "Frameworks/grpc.framework/grpc.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Frameworks/openssl_grpc.framework/openssl_grpc.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": [
+            {
+              "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+              "NSPrivacyAccessedAPITypeReasons": [
+                "C617.1"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "path": "Frameworks/absl.framework/xcprivacy.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "GTMAppAuth_GTMAppAuth.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyTracking": false
+        }
+      },
+      {
+        "path": "abseil_abslWrapper.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyTracking": false,
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyAccessedAPITypes": []
+        }
+      },
+      {
+        "path": "GoogleSignIn_GoogleSignInSwift.bundle/PrivacyInfo.xcprivacy",
+        "content": {
+          "NSPrivacyCollectedDataTypes": [],
+          "NSPrivacyAccessedAPITypes": [],
+          "NSPrivacyTrackingDomains": [],
+          "NSPrivacyTracking": false
+        }
+      }
+    ],
+    "cloudSyncEnabled": false,
+    "debugAuthStringsAbsent": true,
+    "signatureVerifiedLocally": false,
+    "dSYMPresent": true,
+    "appIcon": {
+      "width": 1024,
+      "height": 1024,
+      "alpha": false
+    },
+    "screenshots": [
+      {
+        "width": 1206,
+        "height": 2622,
+        "alpha": false,
+        "path": "Screenshots/iPhone18Pro/03-explorar-recife.jpg"
+      },
+      {
+        "width": 1206,
+        "height": 2622,
+        "alpha": false,
+        "path": "Screenshots/iPhone18Pro/04-categoria-cultura.jpg"
+      },
+      {
+        "width": 1206,
+        "height": 2622,
+        "alpha": false,
+        "path": "Screenshots/iPhone18Pro/05-paco-do-frevo.jpg"
+      },
+      {
+        "width": 1206,
+        "height": 2622,
+        "alpha": false,
+        "path": "Screenshots/iPhone18Pro/06-favoritos.jpg"
+      },
+      {
+        "width": 1206,
+        "height": 2622,
+        "alpha": false,
+        "path": "Screenshots/iPhone18Pro/07-mapa-recife.jpg"
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [
+    "Archive técnico sem assinatura: não pode ser enviado ao TestFlight."
+  ],
+  "distributionBlockers": [
+    "Assinatura válida não comprovada: equipe/certificado/provisionamento adiados pelo responsável.",
+    "Validação da Apple e upload não são executados por este verificador.",
+    "Conta real, telefone e cadastro dos materiais no App Store Connect adiados pelo responsável.",
+    "Rever testes reais do item 8 e autorizações de conteúdo antes da distribuição."
+  ]
+}

@@ -1,0 +1,7 @@
+Arquivos/
+Logs/
+Exportacao/
+.local/
+*.ipa
+*.zip
+__pycache__/

@@ -1,0 +1,48 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: br.com.exemplo.ExploreRecife
+Application UI orientation: Portrait
+Application, pid: 27137, label: 'ApoisVamo Recife'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Alert, {{41.0, 365.0}, {320.0, 172.0}}, label: 'Não foi possível excluir a conta', hitPoint: {201.0, 451.0}
+    Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+     Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+      Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+      Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+       ScrollView, {{41.0, 365.0}, {320.0, 92.0}}, hitPoint: {201.0, 411.0}
+        Other, {{41.0, 365.0}, {320.0, 92.0}}, hitPoint: {201.0, 411.0}
+         StaticText, {{71.0, 387.0}, {260.0, 20.3}}, label: 'Não foi possível excluir a conta', hitPoint: {201.0, 397.2}
+         StaticText, {{71.0, 414.7}, {260.0, 38.0}}, label: 'E-mail ou senha incorretos. Confira os dados e tente novamente.', hitPoint: {201.0, 433.7}
+        Other, {{41.0, 455.0}, {320.0, 2.0}}, hitPoint: {201.0, 456.0}
+        Other, {{328.0, 365.0}, {30.0, 92.0}}, label: 'Barra de rolagem vertical, 1 página', value: 0%, hitPoint: {343.0, 411.0}
+         Other, {{355.0, 326.0}, {3.0, 36.0}}, hitPoint: {356.5, 344.0}
+        Other, {{41.0, 424.0}, {320.0, 30.0}}, label: 'Barra de rolagem horizontal, 1 página', value: 0%, hitPoint: {201.0, 439.0}
+         Other, {{2.0, 451.0}, {36.0, 3.0}}, hitPoint: {20.0, 452.5}
+        Other, {{328.0, 365.0}, {30.0, 92.0}}, label: 'Barra de rolagem vertical, 1 página', value: 0%, hitPoint: {343.0, 411.0}
+         Other, {{355.0, 326.0}, {3.0, 36.0}}, hitPoint: {356.5, 344.0}
+        Other, {{41.0, 424.0}, {320.0, 30.0}}, label: 'Barra de rolagem horizontal, 1 página', value: 0%, hitPoint: {201.0, 439.0}
+         Other, {{2.0, 451.0}, {36.0, 3.0}}, hitPoint: {20.0, 452.5}
+       ScrollView, {{41.0, 457.0}, {320.0, 80.0}}, hitPoint: {201.0, 497.0}
+        Other, {{41.0, 457.0}, {320.0, 80.0}}, hitPoint: {201.0, 497.0}
+         Other, {{57.0, 473.0}, {288.0, 48.0}}, hitPoint: {201.0, 497.0}
+          Button, {{57.0, 473.0}, {288.0, 48.0}}, label: 'OK', hitPoint: {201.0, 497.0}
+        Other, {{328.0, 457.0}, {30.0, 80.0}}, label: 'Barra de rolagem vertical, 1 página', value: 0%, hitPoint: {343.0, 497.0}
+         Other, {{355.0, 547.0}, {3.0, 7.0}}, hitPoint: {356.5, 550.5}
+        Other, {{41.0, 504.0}, {320.0, 30.0}}, label: 'Barra de rolagem horizontal, 1 página', value: 0%, hitPoint: {201.0, 519.0}
+         Other, {{131.0, 531.0}, {7.0, 3.0}}, hitPoint: {134.5, 532.5}
+        Other, {{328.0, 457.0}, {30.0, 80.0}}, label: 'Barra de rolagem vertical, 1 página', value: 0%, hitPoint: {343.0, 497.0}
+         Other, {{355.0, 547.0}, {3.0, 7.0}}, hitPoint: {356.5, 550.5}
+        Other, {{41.0, 504.0}, {320.0, 30.0}}, label: 'Barra de rolagem horizontal, 1 página', value: 0%, hitPoint: {201.0, 519.0}
+         Other, {{131.0, 531.0}, {7.0, 3.0}}, hitPoint: {134.5, 532.5}
+    Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+     Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+      Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+       Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+        Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+         Other, {{41.0, 365.0}, {402.0, 874.0}}, hitPoint: {221.5, 619.5}
+       Other, {{41.0, 365.0}, {320.0, 172.0}}, hitPoint: {201.0, 451.0}
+        Other, {{41.0, 365.0}, {402.0, 874.0}}, hitPoint: {221.5, 619.5}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
