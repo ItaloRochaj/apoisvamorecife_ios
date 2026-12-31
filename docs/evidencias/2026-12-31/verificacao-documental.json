@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T20:25:35.781306-03:00",
+  "generatedAt": "2026-12-31T20:57:15.879028-03:00",
   "scope": "links e anchors locais; sem teste de app ou HTTP externo",
-  "markdownFiles": 28,
-  "localReferencesChecked": 201,
+  "markdownFiles": 30,
+  "localReferencesChecked": 209,
   "passed": true,
   "errors": []
 }

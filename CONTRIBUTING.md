@@ -1,5 +1,7 @@
 # Contribuindo com ApoisVamo Recife
 
+Consulte também o [padrão de commits](docs/gestao/PADRAO_DE_COMMITS.md), com tipos, corpo, validação e regras para histórico publicado.
+
 ## Antes de alterar
 
 Ler o [README](README.md), [escopo](docs/produto/ESCOPO_E_FLUXOS.md), [decisões](docs/arquitetura/DECISOES.md) e [pendências](docs/gestao/PENDENCIAS_E_ENTREGA.md). Preservar a decisão de não publicar TestFlight/configurar contas externas até nova autorização do responsável.

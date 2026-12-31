@@ -7,6 +7,8 @@
 
 > **Documento de referência do projeto — consolidação em 31/12/2026.** Este README reúne produto, evolução, implementação, configuração, testes e pendências. O aplicativo está em preparação local de distribuição: **não foi enviado ao TestFlight nem publicado na App Store**. Leia os estados abaixo antes de interpretar uma implementação como uma entrega validada em produção.
 
+> **Histórico organizado:** a branch `history/commits-organizados` separa o snapshot `a70feb5` em commits lógicos, sem fingir versões antigas. Veja o [mapa dos commits](docs/historico/MAPA_DOS_COMMITS.md) e o [padrão adotado](docs/gestao/PADRAO_DE_COMMITS.md). A develop original foi preservada durante a preparação.
+
 ## Sumário
 
 1. [Visão geral, problema e proposta](#visao-geral)

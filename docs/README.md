@@ -42,3 +42,8 @@ Os arquivos `.xcarchive`, `.xcresult`, caches, logs brutos e ZIPs continuam loca
 O [README anterior](historico/README-estado-anterior.md) foi preservado para rastrear o estado antes desta consolidação. Ele não substitui o README atual. O [CHANGELOG](../CHANGELOG.md) distingue evolução funcional reconstituída de releases efetivamente distribuídas.
 
 **Regra de manutenção:** mudança de comportamento exige atualizar escopo e README; mudança de dados exige revisar arquitetura/privacidade; execução de teste exige evidência e limite; alteração de decisão exige entrada no registro de decisões; pendência concluída exige critério e prova no backlog.
+
+
+## Histórico Git organizado
+
+[Mapa e proveniência](historico/MAPA_DOS_COMMITS.md), [manifesto das importações](historico/commits-organizados.json), [padrão de commits](gestao/PADRAO_DE_COMMITS.md) e [comparação do snapshot](evidencias/2026-12-31/comparacao-snapshot.json). A sequência foi reconstruída por assunto a partir do snapshot existente, sem fabricar versões antigas ou reescrever develop automaticamente.
