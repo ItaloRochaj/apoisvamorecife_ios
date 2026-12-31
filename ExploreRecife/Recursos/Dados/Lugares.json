@@ -1,0 +1,2987 @@
+[
+  {
+    "id": "marco",
+    "name": "Marco Zero",
+    "category": "História",
+    "area": "Recife Antigo",
+    "address": "Praça Rio Branco, s/n",
+    "lat": -8.063374,
+    "lon": -34.870972,
+    "photos": [
+      {
+        "key": "marco0",
+        "author": "MTur Destinos",
+        "license": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ground_Zero_-_Recife_-_Pernambuco-Brasil.jpg"
+      },
+      {
+        "key": "marco1",
+        "author": "Junancy B Wanderley Jr",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Marco_zero_do_recife_na_pra%C3%A7a_bar%C3%A3o_do_Rio_Branco%2C_tendo_no_centro_da_pra%C3%A7a_a_rosa_dos_ventos_do_pintor_Cicero_Dias%2C_ao_funco_parque_das_esculturas%2C_obra_dp_artista_Francisco_Brenand.jpg"
+      },
+      {
+        "key": "marco2",
+        "author": "Portal da Copa/ME",
+        "license": "CC BY 3.0 BR",
+        "url": "https://creativecommons.org/licenses/by/3.0/br/",
+        "source": "https://commons.wikimedia.org/wiki/File:Ground_Zero_-_Recife_-_Pernambuco_-_Brazil.jpg"
+      },
+      {
+        "key": "marco3",
+        "author": "Portal da Copa/ME derivative work: Juniorpetjua",
+        "license": "CC BY 3.0 BR",
+        "url": "https://creativecommons.org/licenses/by/3.0/br/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rosa_dos_ventos_de_C%C3%ADcero_Dias_-_Marco_Zero_-_Recife-PE.jpg"
+      }
+    ],
+    "desc": "Procure a rosa dos ventos de Cícero Dias no piso da praça. De frente para a água, você vê a Coluna de Cristal do outro lado do porto.",
+    "hours": "Praça ao ar livre, com acesso livre.",
+    "price": "Grátis",
+    "hint": "Da praça, siga a pé até a Rua do Bom Jesus ou procure o embarque para o Parque das Esculturas.",
+    "site": "https://visit.recife.pe.gov.br/lugar/marco-zero/",
+    "link": "Guia da Prefeitura",
+    "instagram": null,
+    "free": true,
+    "zone": "centro",
+    "route": null,
+    "tags": "praça barão do rio branco rosa dos ventos"
+  },
+  {
+    "id": "frevo",
+    "name": "Paço do Frevo",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Praça do Arsenal da Marinha, 91",
+    "lat": -8.061472,
+    "lon": -34.871597,
+    "photos": [
+      {
+        "key": "guia_frevo",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 8",
+        "license": "Foto do guia",
+        "symbol": null
+      },
+      {
+        "key": "frevo0",
+        "author": "MTur Destinos",
+        "license": "Domínio público",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:19-03-2018_Pa%C3%A7o_do_Frevo.jpg"
+      },
+      {
+        "key": "frevo1",
+        "author": "Luiz maciel silva",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Exposi%C3%A7%C3%A3o_Frevo_Vivo_3%C2%BA_andar_2025.jpg"
+      },
+      {
+        "key": "frevo2",
+        "author": "Luiz maciel silva",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Fachada_Paco_do_Frevo_mai_2025.jpg"
+      },
+      {
+        "key": "frevo3",
+        "author": "MTur Destinos",
+        "license": "Domínio público",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:2018_-_Pa%C3%A7o_do_Frevo_Frevo_da_Cabe%C3%A7a_aos_P%C3%A9s.jpg"
+      }
+    ],
+    "desc": "Estandartes, música e passos de dança contam a história do frevo, reconhecido pela UNESCO em 2012 como patrimônio imaterial da humanidade.",
+    "hours": "Ter a sex, 10h às 18h. Sáb e dom, 11h às 19h.",
+    "price": "R$ 10 inteira · R$ 5 meia",
+    "hint": "No último andar, olhe para o chão de vidro e descubra os símbolos das agremiações. Terça tem entrada gratuita. A última entrada é 30 minutos antes do fechamento. Fecha às segundas.",
+    "site": "https://pacodofrevo.org.br/visite/",
+    "link": "Visita e ingressos",
+    "instagram": "pacodofrevo",
+    "free": false,
+    "zone": "centro",
+    "route": null,
+    "tags": "museu carnaval dança música museu museus",
+    "page": 8
+  },
+  {
+    "id": "rua",
+    "name": "Rua do Bom Jesus",
+    "category": "História",
+    "area": "Recife Antigo",
+    "address": "Rua do Bom Jesus",
+    "lat": -8.062527,
+    "lon": -34.871577,
+    "photos": [
+      {
+        "key": "rua0",
+        "author": "MTur Destinos",
+        "license": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rua_do_Bom_Jesus%2C_Recife_antigo.jpg"
+      },
+      {
+        "key": "rua1",
+        "author": "Raul DS",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bairro_do_Recife_Antigo_-_Recife_-_Pernambuco_-_Brasil.jpg"
+      },
+      {
+        "key": "rua2",
+        "author": "A. Júnior",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bom_Jesus_street%2C_Old_Recife_-_Recife%2C_Pernambuco%2C_Brazil%282%29.jpg"
+      },
+      {
+        "key": "rua3",
+        "author": "A. Júnior",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Bom_Jesus_street%2C_Old_Recife_-_Recife%2C_Pernambuco%2C_Brazil.jpg"
+      }
+    ],
+    "desc": "Caminhe entre sobrados coloridos e observe os detalhes das sacadas. Na antiga Rua dos Judeus fica a Sinagoga Kahal Zur Israel.",
+    "hours": "Via pública, com acesso livre.",
+    "price": "Grátis",
+    "hint": "Combine o passeio com a Praça do Arsenal. Para entrar na sinagoga, confira os horários da instituição.",
+    "site": "https://visit.recife.pe.gov.br/roteiros/roteiro-teste-3-dias/",
+    "link": "Roteiro da Prefeitura",
+    "instagram": null,
+    "free": true,
+    "zone": "centro",
+    "route": null,
+    "tags": "sinagoga rua dos judeus casario"
+  },
+  {
+    "id": "cais",
+    "name": "Cais do Sertão",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Av. Alfredo Lisboa, s/n, Armazém 10",
+    "lat": -8.061228,
+    "lon": -34.87045,
+    "photos": [
+      {
+        "key": "cais0",
+        "author": "MTur Destinos",
+        "license": "Domínio público",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:BRUNO_LIMA_CAIS_DO_SERTAO_RECIFE_PE_%2839114020220%29.jpg"
+      },
+      {
+        "key": "cais1",
+        "author": "Lais Castro",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Museu_Cais_do_Sertao_02.jpg"
+      },
+      {
+        "key": "cais2",
+        "author": "Luci Correia",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Museu_Cais_do_Sert%C3%A3o%2C_Recife.jpg"
+      },
+      {
+        "key": "cais3",
+        "author": "Lais Castro",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Museu_Cais_do_Sertao_04.jpg"
+      },
+      {
+        "key": "guia_cais",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 11",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "No antigo armazém do porto, a música de Luiz Gonzaga guia a viagem pelo sertão. Sons, objetos e instalações interativas contam histórias do cotidiano sertanejo.",
+    "hours": "Ter a sex, 10h às 16h. Sáb e dom, 13h às 18h.",
+    "price": "R$ 10 inteira · R$ 5 meia",
+    "hint": "Terça grátis. Na última quinta do mês, abre até 20h. Última entrada 30 minutos antes de fechar. Fecha às segundas.",
+    "site": "https://caisdosertao.pe.gov.br/informacoes/",
+    "link": "Visita e ingressos",
+    "instagram": "caisdosertao",
+    "free": false,
+    "zone": "centro",
+    "route": null,
+    "tags": "museu luiz gonzaga forró museu museus",
+    "page": 11
+  },
+  {
+    "id": "praia",
+    "name": "Praia de Boa Viagem",
+    "category": "Ao ar livre",
+    "area": "Boa Viagem",
+    "address": "Av. Boa Viagem, na altura da Praça de Boa Viagem",
+    "lat": -8.1317,
+    "lon": -34.89973,
+    "photos": [
+      {
+        "key": "praia0",
+        "author": "Raul DS",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Boa_Viagem_%282%29_-_Recife_-_Pernambuco%2C_Brasil.jpg"
+      },
+      {
+        "key": "praia1",
+        "author": "A. Júnior",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cal%C3%A7ad%C3%A3o_e_ciclovia_da_Praia_de_Boa_Viagem_-_Recife%2C_Pernambuco%2C_Brasil.jpg"
+      },
+      {
+        "key": "praia2",
+        "author": "A. Duarte",
+        "license": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Natural_pools_-_Boa_Viagem_Beach_-_Recife%2C_Pernambuco%2C_Brazil.jpg"
+      },
+      {
+        "key": "praia3",
+        "author": "Raul",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Barreira_de_recifes_da_Praia_de_Boa_Viagem_-_Recife%2C_Pernambuco%2C_Brasil.jpg"
+      }
+    ],
+    "desc": "Na orla de Boa Viagem, o calçadão acompanha a faixa de areia. A rota leva ao trecho próximo à pracinha, com a igreja e a feira de artesanato.",
+    "hours": "Orla de acesso livre.",
+    "price": "Grátis",
+    "hint": "Este passeio é pelo calçadão. Observe a sinalização local sobre riscos no mar.",
+    "site": "https://visit.recife.pe.gov.br/lugar/praca-de-boa-viagem/",
+    "link": "Conheça a pracinha",
+    "instagram": null,
+    "free": true,
+    "zone": "boa",
+    "route": null,
+    "tags": "orla praia mar calçadão"
+  },
+  {
+    "id": "cinema",
+    "name": "Cinema São Luiz",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua da Aurora, 175",
+    "lat": -8.062088,
+    "lon": -34.882049,
+    "photos": [
+      {
+        "key": "cinema0",
+        "author": "Hilary Shirley Carneiro dos Santos",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinema_S%C3%A3o_Luiz.jpg"
+      },
+      {
+        "key": "cinema1",
+        "author": "Direitos Urbanos",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cinema_S%C3%A3o_Luiz_-_Recife.jpg"
+      },
+      {
+        "key": "cinema2",
+        "author": "Leonaardog",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:%281%29_Cinema_S%C3%A3o_Luiz_-_Boa_Vista%2C_Recife.jpg"
+      },
+      {
+        "key": "cinema3",
+        "author": "Amancio do Compromisso",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Cine_S%C3%A3o_Luiz_16.jpg"
+      }
+    ],
+    "desc": "Na esquina da Rua da Aurora, este cinema de rua preserva uma sala com vitrais e ornamentação histórica. A programação inclui filmes, mostras e festivais.",
+    "hours": "Conforme a sessão.",
+    "price": "Consulte a sessão",
+    "hint": "Confira o filme, o horário e o ingresso antes de sair. O acesso à sala acompanha a programação.",
+    "site": "https://linktr.ee/cinemasaoluiz",
+    "link": "Programação e ingressos",
+    "instagram": "cinemasaoluizpe",
+    "free": false,
+    "zone": "centro",
+    "route": null,
+    "tags": "filme cinema são luiz festival"
+  },
+  {
+    "id": "parque",
+    "name": "Parque das Esculturas",
+    "category": "Ao ar livre",
+    "area": "Recife Antigo",
+    "address": "Molhe do Porto do Recife, em frente ao Marco Zero",
+    "lat": -8.063972,
+    "lon": -34.869173,
+    "photos": [
+      {
+        "key": "parque0",
+        "author": "Luís Guilherme",
+        "license": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Torre_de_Cristal_-_Recife-PE%282%29.jpg"
+      },
+      {
+        "key": "parque1",
+        "author": "MTur Destinos",
+        "license": "Domínio público",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:BRUNO_LIMA_PARQUE_DAS_ESCULTURAS_FRANCISCO_BRENNAND_RECIFE_PE.jpg"
+      },
+      {
+        "key": "parque2",
+        "author": "Daniele Gidsicki from no mundo, Brasil",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Francisco_Brennand_-_Escultura%2C_Marco_Zero_%28Recife%29.jpg"
+      },
+      {
+        "key": "parque3",
+        "author": "Marcus Vinicius Lima Martins",
+        "license": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_dos_Cristais%2C_Recife.jpg"
+      }
+    ],
+    "desc": "Entre o porto e o mar, as obras de Francisco Brennand ocupam o molhe. A Coluna de Cristal marca a paisagem de quem olha a partir do Marco Zero.",
+    "hours": "Ter a sex, 10h às 17h. Fins de semana e feriados, 9h às 18h.",
+    "price": "Consulte a travessia",
+    "hint": "A rota termina no embarque do Marco Zero. Confirme o valor da travessia e o último barco de volta. A entrada no parque encerra 20 minutos antes de fechar.",
+    "site": "https://recentro.recife.pe.gov.br/parque-de-esculturas-francisco-brennand/",
+    "link": "Informações da Prefeitura",
+    "instagram": null,
+    "free": false,
+    "zone": "centro",
+    "route": [
+      -8.063168,
+      -34.870812
+    ],
+    "tags": "francisco brennand torre coluna de cristal passeio barco"
+  },
+  {
+    "id": "irb",
+    "name": "Instituto Ricardo Brennand",
+    "category": "Cultura",
+    "area": "Várzea",
+    "address": "Alameda Antônio Brennand, s/n",
+    "lat": -8.06527,
+    "lon": -34.96279,
+    "photos": [
+      {
+        "key": "irb0",
+        "author": "Marina Guerra",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Castelo_Brennand_%28Instituto_Ricardo_Brennand%29_-_Recife_-_Pernambuco_-_Brasil%283%29.jpg"
+      },
+      {
+        "key": "irb1",
+        "author": "Tainá Lossëhelin from São Paulo, Brasil",
+        "license": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Instituto_Ricardo_Brennand_-_Recife-PE%2C_Sala_dos_Cavaleiros_do_Museu_Castelo_S%C3%A3o_Jo%C3%A3o.jpg"
+      },
+      {
+        "key": "irb2",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Avenue_of_imperial_palms_at_the_Instituto_Ricardo_Brennand%2C_Recife.jpg"
+      },
+      {
+        "key": "irb3",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Exhibition_hall_with_Gothic_brick_arches%2C_Instituto_Ricardo_Brennand%2C_Recife.jpg"
+      },
+      {
+        "key": "guia_irb",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 9",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Desde 2002, as terras do antigo Engenho São João abrigam o Museu Castelo São João, a pinacoteca e jardins de esculturas. Há armaduras, armas brancas e pinturas sobre o Brasil.",
+    "hours": "Ter e qua, 13h às 17h. Qui a dom, 10h às 17h.",
+    "price": "Consulte os ingressos",
+    "hint": "Reserve tempo para caminhar entre o castelo e a pinacoteca. A última entrada é às 16h30. Ao planejar sua visita, selecione o Instituto na Várzea. A Oficina Francisco Brennand fica em outro endereço.",
+    "site": "https://institutoricardobrennand.org.br/",
+    "link": "Visita e ingressos",
+    "instagram": "institutorb",
+    "free": false,
+    "zone": "irb",
+    "route": null,
+    "tags": "museu castelo arte jardins museu museus IRB",
+    "page": 9
+  },
+  {
+    "id": "hotel",
+    "name": "Novotel Recife Marina",
+    "category": "Hospedagem",
+    "area": "São José",
+    "address": "Cais de Santa Rita, 46",
+    "lat": -8.06937,
+    "lon": -34.87538,
+    "photos": [
+      {
+        "key": "hotel0",
+        "author": "Accor · Novotel Recife Marina",
+        "license": "Imagem promocional para referência. Substituir ou licenciar antes da publicação.",
+        "url": "https://all.accor.com/hotel/B8N0/index.pt-br.shtml",
+        "source": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_5554553:4by3?$1024_768$"
+      },
+      {
+        "key": "hotel1",
+        "author": "Accor · Novotel Recife Marina",
+        "license": "Imagem promocional para referência. Substituir ou licenciar antes da publicação.",
+        "url": "https://all.accor.com/hotel/B8N0/index.pt-br.shtml",
+        "source": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_6554262:4by3?$1024_768$"
+      },
+      {
+        "key": "hotel2",
+        "author": "Accor · Novotel Recife Marina",
+        "license": "Imagem promocional para referência. Substituir ou licenciar antes da publicação.",
+        "url": "https://all.accor.com/hotel/B8N0/index.pt-br.shtml",
+        "source": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_8233145:4by3?$1024_768$"
+      },
+      {
+        "key": "hotel3",
+        "author": "Accor · Novotel Recife Marina",
+        "license": "Imagem promocional para referência. Substituir ou licenciar antes da publicação.",
+        "url": "https://all.accor.com/hotel/B8N0/index.pt-br.shtml",
+        "source": "https://m.ahstatic.com/is/image/accorhotels/HCM_P_8245210:4by3?$1024_768$"
+      }
+    ],
+    "desc": "Hotel junto à marina, em São José. Para explorar o centro, confira a localização no mapa e compare a distância até os lugares que você salvou.",
+    "hours": "Confira o check-in e o check-out na reserva.",
+    "price": "Diária sob consulta",
+    "hint": "O valor depende das datas e da acomodação. Consulte a disponibilidade diretamente com o hotel.",
+    "site": "https://all.accor.com/hotel/B8N0/index.pt-br.shtml",
+    "link": "Ver diárias e reservar",
+    "instagram": null,
+    "free": false,
+    "zone": "centro",
+    "route": null,
+    "tags": "hotel marina novotel"
+  },
+  {
+    "id": "cidade",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu da Cidade do Recife",
+    "category": "Cultura",
+    "area": "São José",
+    "address": "Praça das Cinco Pontas, s/n",
+    "lat": -8.071691,
+    "lon": -34.880935,
+    "photos": [
+      {
+        "key": "guia_cidade",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 5",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Os holandeses ergueram o primeiro Forte das Cinco Pontas em 1630. Hoje, mapas, fotografias e achados arqueológicos mostram como o Recife cresceu ao redor dele.",
+    "hours": "Qua a sex, 10h às 17h. Sáb e dom, 10h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Compare o traçado das ruas nos mapas antigos com o bairro que você vê ao sair do forte.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 5,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "gonzaga",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Memorial Luiz Gonzaga",
+    "category": "Cultura",
+    "area": "Santo Antônio",
+    "address": "Pátio de São Pedro, 35",
+    "lat": -8.067225,
+    "lon": -34.878928,
+    "photos": [
+      {
+        "key": "guia_gonzaga",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 5",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Discos, instrumentos e filmes acompanham a trajetória de Luiz Gonzaga, o Rei do Baião, do sertão aos palcos brasileiros.",
+    "hours": "Seg a sex, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure as sanfonas e as fotografias. O Cais do Sertão conta a mesma história por meio de sons e instalações.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 5,
+    "tags": "Memorial memoriais",
+    "approximate": false
+  },
+  {
+    "id": "murillo",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Museu Murillo La Greca",
+    "category": "Cultura",
+    "area": "Parnamirim",
+    "address": "Rua Leonardo Bezerra Cavalcante, 366",
+    "lat": -8.037325,
+    "lon": -34.909832,
+    "photos": [
+      {
+        "key": "guia_murillo",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 6",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Uma doação do próprio Murillo La Greca deu origem ao museu em 1985. Seus desenhos, pinturas e cartas revelam o trabalho do artista dentro e fora do ateliê.",
+    "hours": "Qua a sex, 9h às 12h e 14h às 17h. Sáb, 10h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe como os traços dos estudos em papel se transformam nas figuras das pinturas.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 6,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "muafro",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu de Artes Afro-Brasil Rolando Toro",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Rua Mariz e Barros, 328",
+    "lat": -8.062854,
+    "lon": -34.873052,
+    "photos": [
+      {
+        "key": "guia_muafro",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 6",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Cerca de 70 peças cedidas pelo antropólogo Rolando Toro apresentam diferentes tradições africanas e afro-brasileiras no Centro Cultural e Turístico do Recife.",
+    "hours": "Qua a sáb, 13h às 17h. Dom, 13h às 18h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Repare nas formas e nos símbolos das peças. Busque nas legendas a origem de cada uma.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 6,
+    "tags": "Museu museus MUAFRO",
+    "approximate": false
+  },
+  {
+    "id": "mapPopular",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu de Arte Popular",
+    "category": "Cultura",
+    "area": "São José",
+    "address": "Rua Felipe Camarão",
+    "lat": -8.067311,
+    "lon": -34.879007,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "paintpalette.fill"
+      }
+    ],
+    "desc": "Da antiga Galeria Nega-Fulô, de Silvia Coimbra, veio uma coleção que atravessa os nove estados do Nordeste. Há figuras de barro, gesso e madeira.",
+    "hours": "Seg a sex, 9h às 13h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Muitas obras aparecem no livro O Reinado da Lua. Procure os nomes dos artesãos nas legendas.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 7,
+    "tags": "Museu museus MAP",
+    "approximate": false
+  },
+  {
+    "id": "brum",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu Militar Forte do Brum",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Praça da Comunidade Luso Brasileira",
+    "lat": -8.053399,
+    "lon": -34.870974,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "shield.lefthalf.filled"
+      }
+    ],
+    "desc": "Dentro de uma fortificação do Recife Antigo, o museu conta desde 1987 a história do Exército pelo olhar de soldados nordestinos.",
+    "hours": "Ter a sex, 9h às 17h. Sáb e dom, 14h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe a posição do forte em relação à área portuária e procure nas exposições as histórias dos soldados.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 7,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "iahgp",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Instituto Arqueológico, Histórico e Geográfico Pernambucano",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua do Hospício, 130",
+    "lat": -8.061734,
+    "lon": -34.884386,
+    "photos": [
+      {
+        "key": "guia_iahgp",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 7",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "O IAHGP reúne museu, biblioteca e arquivo. A revista do instituto mantém em circulação pesquisas sobre a história de Pernambuco há gerações.",
+    "hours": "Seg a sex, 8h às 12h e 14h às 16h. Sáb, 8h às 12h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Se a ideia é pesquisar na biblioteca, confira antes as condições de consulta aos documentos.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 7,
+    "tags": "Centro cultural",
+    "approximate": false
+  },
+  {
+    "id": "abolicao",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu da Abolição",
+    "category": "Cultura",
+    "area": "Madalena",
+    "address": "Rua Benfica, 1150",
+    "lat": -8.056948,
+    "lon": -34.909016,
+    "photos": [
+      {
+        "key": "guia_abolicao",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 10",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "O Sobrado Grande da Madalena, do século XIX, abriga exposições sobre escravidão, abolição e resistência negra. A visita liga essas histórias ao Recife de hoje.",
+    "hours": "Seg a sex, 9h às 17h. Sáb, 13h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Consulte a programação de encontros e ações educativas sobre identidade e ancestralidade.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 10,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "muhne",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Museu do Homem do Nordeste",
+    "category": "Cultura",
+    "area": "Casa Forte",
+    "address": "Av. Dezessete de Agosto, 2187",
+    "lat": -8.030439,
+    "lon": -34.925636,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "person.3.fill"
+      }
+    ],
+    "desc": "Fundado em 1979 por Gilberto Freyre, o Muhne reúne cerca de 16 mil peças. Objetos indígenas, africanos e europeus revelam o cotidiano e a religiosidade no Nordeste.",
+    "hours": "Ter a sex, 8h30 às 17h. Sáb, dom e feriados, 13h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe o que utensílios domésticos e peças de arte popular dizem sobre quem os fazia e usava.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 10,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "nucleoAfro",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Núcleo de Cultura Afro-Brasileira",
+    "category": "Cultura",
+    "area": "Santo Antônio",
+    "address": "Pátio de São Pedro, s/n",
+    "lat": -8.066994,
+    "lon": -34.87891,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "music.note.list"
+      }
+    ],
+    "desc": "Criado em 2001, o núcleo promove exposições e debates e participa da organização da Noite dos Tambores Silenciosos.",
+    "hours": "Qua a dom, 9h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "A sede fica no Pátio de São Pedro. A celebração dos tambores acontece no Pátio do Terço.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 10,
+    "tags": "Centro cultural tambores",
+    "approximate": true
+  },
+  {
+    "id": "oficina",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "irb",
+    "name": "Oficina Francisco Brennand",
+    "category": "Cultura",
+    "area": "Várzea",
+    "address": "Rua Diogo de Vasconcelos, s/n",
+    "lat": -8.053646,
+    "lon": -34.974154,
+    "photos": [
+      {
+        "key": "guia_oficina",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 11",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Na antiga fábrica de cerâmica, esculturas de Francisco Brennand ocupam pátios e jardins. O passeio passa por ateliês, uma olaria e um jardim projetado por Burle Marx.",
+    "hours": "Ter a dom, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure a capela de Paulo Mendes da Rocha e Eduardo Colonelli. A Oficina e o Instituto Ricardo Brennand têm entradas diferentes.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 11,
+    "tags": "Museu",
+    "approximate": false
+  },
+  {
+    "id": "mamam",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu de Arte Moderna Aloísio Magalhães",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua da Aurora, 265",
+    "lat": -8.061368,
+    "lon": -34.881503,
+    "photos": [
+      {
+        "key": "guia_mamam",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 12",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Em 1997, a antiga galeria da Rua da Aurora virou o MAMAM. O casarão do século XIX guarda mais de mil obras, entre elas trabalhos de Tarsila do Amaral, Gilvan Samico e Tomie Ohtake.",
+    "hours": "Qua a sex, 10h às 17h. Sáb e dom, 10h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "As obras em cartaz mudam. Confira a exposição da vez e repare no vão da escada do casarão.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 12,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "minerais",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "irb",
+    "name": "Museu de Minerais e Rochas",
+    "category": "Cultura",
+    "area": "Cidade Universitária",
+    "address": "Centro de Tecnologia e Geociências - Av. da Arquitetura",
+    "lat": -8.053263,
+    "lon": -34.955033,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "diamond.fill"
+      }
+    ],
+    "desc": "Ligado à UFPE desde 1967, o museu reúne mais de cinco mil amostras de minerais, rochas, fósseis e gemas, além de instrumentos de pesquisa.",
+    "hours": "Ter a dom, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure a coleção do Nordeste, com mais de 700 amostras que ajudam a ler a formação geológica da região.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 13,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "freyre",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Casa-Museu Magdalena e Gilberto Freyre",
+    "category": "Cultura",
+    "area": "Apipucos",
+    "address": "Rua Jorge Tasso Neto, s/n - Primeiro Portão",
+    "lat": -8.020598,
+    "lon": -34.938482,
+    "photos": [
+      {
+        "key": "guia_freyre",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 13",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Gilberto Freyre viveu mais de 40 anos na Vivenda Santo Antônio. A casa preserva os ambientes da família, com livros, pratarias, porcelanas e arte popular.",
+    "hours": "Seg a sex, 8h30 às 16h30.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe como as peças de diferentes procedências convivem na decoração de uma casa do século XIX.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 13,
+    "tags": "Museu",
+    "approximate": false
+  },
+  {
+    "id": "medicina",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Memorial da Medicina de Pernambuco",
+    "category": "Cultura",
+    "area": "Derby",
+    "address": "Rua Amauri de Medeiros, 206",
+    "lat": -8.058324,
+    "lon": -34.898483,
+    "photos": [
+      {
+        "key": "guia_medicina",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 14",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Inaugurado em 1927, o edifício neocolonial de Giacomo Palumbo recebeu a primeira Faculdade de Medicina do estado. Hoje abriga objetos e documentos da história médica pernambucana.",
+    "hours": "Seg a sex, 7h30 às 19h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Repare na fachada e confirme o horário das salas do museu, que pode diferir do expediente do prédio.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 14,
+    "tags": "Memorial memoriais",
+    "approximate": true
+  },
+  {
+    "id": "sacra",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu Franciscano de Arte Sacra",
+    "category": "Cultura",
+    "area": "Santo Antônio",
+    "address": "Rua do Imperador Pedro II, s/n",
+    "lat": -8.06259,
+    "lon": -34.877214,
+    "photos": [
+      {
+        "key": "guia_sacra",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 14",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Na Capela Dourada, o barroco pernambucano aparece dos altares ao teto. Imagens, pinturas e objetos litúrgicos guardam a memória da tradição franciscana.",
+    "hours": "Seg a sex, 8h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Olhe para cima e acompanhe a sequência de pinturas emolduradas pela talha dourada.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 14,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "brunet",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu de História Natural Louis Jacques Brunet",
+    "category": "Cultura",
+    "area": "Santo Amaro",
+    "address": "Rua da Aurora, 703",
+    "lat": -8.057954,
+    "lon": -34.879452,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "bird.fill"
+      }
+    ],
+    "desc": "O naturalista francês Louis Jacques Brunet criou a coleção no século XIX. Hoje, mais de cinco mil peças de botânica, geologia e zoologia ocupam o Ginásio Pernambucano.",
+    "hours": "Seg a sex, 8h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Há mais de mil aves taxidermizadas no acervo. Confirme o acesso com o colégio antes da visita.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 15,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "chico",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Memorial Chico Science",
+    "category": "Cultura",
+    "area": "Santo Antônio",
+    "address": "Pátio de São Pedro, 21",
+    "lat": -8.067122,
+    "lon": -34.878842,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "headphones"
+      }
+    ],
+    "desc": "Três salas percorrem a vida de Chico Science e as raízes do manguebeat. Clipes, reportagens e imagens de shows aproximam o visitante da cena musical dos anos 1990.",
+    "hours": "Qua a dom, 9h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure os registros das influências de Mestre Salustiano e James Brown na música de Chico.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 15,
+    "tags": "Memorial memoriais",
+    "approximate": false
+  },
+  {
+    "id": "mepe",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Museu do Estado de Pernambuco",
+    "category": "Cultura",
+    "area": "Graças",
+    "address": "Av. Rui Barbosa, 960",
+    "lat": -8.044507,
+    "lon": -34.901646,
+    "photos": [
+      {
+        "key": "guia_mepe",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 15",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Criado em 1929, o MEPE reúne arte sacra, móveis, documentos e pinturas que revelam como mudaram os costumes em Pernambuco.",
+    "hours": "Ter a sex, 9h às 17h. Sáb e dom, 14h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Compare o mobiliário das diferentes épocas e reserve uns minutos para o jardim do casarão.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 15,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "nuclear",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "irb",
+    "name": "Museu de Ciências Nucleares",
+    "category": "Cultura",
+    "area": "Cidade Universitária",
+    "address": "Av. Prof. Luiz Freire, 1000",
+    "lat": -8.057168,
+    "lon": -34.955389,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "atom"
+      }
+    ],
+    "desc": "A UFPE abriu o museu em 2010 para explicar como a tecnologia nuclear faz parte da vida cotidiana. Maquetes, instrumentos e vídeos aproximam o público das pesquisas da universidade.",
+    "hours": "Seg a sex, 8h30 às 11h e 13h30 às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Confira com a UFPE a disponibilidade de atividades interativas e visitas para grupos.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 16,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "carnaval",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Casa do Carnaval",
+    "category": "Cultura",
+    "area": "Santo Antônio",
+    "address": "Pátio de São Pedro, 52",
+    "lat": -8.066788,
+    "lon": -34.879055,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "theatermasks.fill"
+      }
+    ],
+    "desc": "No Pátio de São Pedro, partituras, entrevistas e mais de cinco mil volumes registram as festas populares de Pernambuco, do frevo ao afoxé.",
+    "hours": "Qua a dom, 9h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Pergunte pela programação de oficinas e exposições sobre maracatu, ciranda e coco.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 16,
+    "tags": "Centro cultural",
+    "approximate": false
+  },
+  {
+    "id": "trem",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu do Trem",
+    "category": "Cultura",
+    "area": "São José",
+    "address": "Rua Floriano Peixoto, s/n",
+    "lat": -8.067464,
+    "lon": -34.8836,
+    "photos": [
+      {
+        "key": "guia_trem",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 16",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Em 1972, a antiga Estação Central do Recife recebeu o primeiro museu ferroviário do Brasil. Locomotivas, vagões e documentos contam como os trilhos ligavam cidades.",
+    "hours": "Ter a sex, 9h às 17h. Sáb e dom, 10h às 14h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe o tamanho das locomotivas junto às plataformas da antiga estação.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 16,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "cultura",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Casa da Cultura de Pernambuco",
+    "category": "Cultura",
+    "area": "São José",
+    "address": "Rua Floriano Peixoto",
+    "lat": -8.066281,
+    "lon": -34.882639,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "bag.fill"
+      }
+    ],
+    "desc": "A Casa de Detenção de 1855 virou centro cultural em 1976. As antigas celas deram lugar a lojas de artesanato e o prédio também recebe teatro e música.",
+    "hours": "Seg a sáb, 9h às 17h. Dom, 9h às 14h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure os painéis de Cícero Dias sobre as revoluções pernambucanas de 1817 e 1824.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 17,
+    "tags": "Centro cultural",
+    "approximate": false
+  },
+  {
+    "id": "gabinete",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Gabinete Português de Leitura de Pernambuco",
+    "category": "Cultura",
+    "area": "Santo Antônio",
+    "address": "Rua do Imperador Pedro II, 290",
+    "lat": -8.063015,
+    "lon": -34.877073,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "books.vertical.fill"
+      }
+    ],
+    "desc": "Desde 1850, o Gabinete cultiva os vínculos entre Portugal e Pernambuco. A biblioteca guarda obras literárias e publicações históricas em língua portuguesa.",
+    "hours": "Seg a sex, 8h às 12h e 13h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Confirme as regras de consulta se pretende pesquisar uma edição específica.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 17,
+    "tags": "Centro cultural",
+    "approximate": false
+  },
+  {
+    "id": "pasargada",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Espaço Pasárgada",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua da União, 263",
+    "lat": -8.059607,
+    "lon": -34.881155,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "book.fill"
+      }
+    ],
+    "desc": "Na casa dos avós, onde Manuel Bandeira passou parte da infância, hoje se fazem saraus, oficinas e lançamentos de livros. O espaço foi reconhecido como museu em 2011.",
+    "hours": "Seg a sex, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure uma visita guiada para conhecer as lembranças do poeta ligadas à Rua da União.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 17,
+    "tags": "Centro cultural",
+    "approximate": false
+  },
+  {
+    "id": "benfica",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Centro Cultural Benfica",
+    "category": "Cultura",
+    "area": "Madalena",
+    "address": "Rua Benfica, 157",
+    "lat": -8.060602,
+    "lon": -34.901791,
+    "photos": [
+      {
+        "key": "guia_benfica",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 17",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "O casarão do século XIX abriga o Teatro Joaquim Cardozo, a Livraria Benfica e o Instituto de Arte Contemporânea da UFPE.",
+    "hours": "Seg a sex, 8h às 22h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Consulte a programação da universidade para combinar uma exposição com uma peça ou concerto.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 17,
+    "tags": "Centro cultural",
+    "approximate": false
+  },
+  {
+    "id": "ufrpe",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Memorial da UFRPE",
+    "category": "Cultura",
+    "area": "Dois Irmãos",
+    "address": "Rua Dom Manuel de Medeiros, s/n",
+    "lat": -8.016523,
+    "lon": -34.951315,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "graduationcap.fill"
+      }
+    ],
+    "desc": "Documentos e objetos da Universidade Federal Rural de Pernambuco contam a história da instituição e das pesquisas desenvolvidas no campus.",
+    "hours": "Seg a sex, 10h às 18h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "No campus de Dois Irmãos, procure a Casa Histórica e confirme o horário das exposições.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 18,
+    "tags": "Memorial memoriais",
+    "approximate": false
+  },
+  {
+    "id": "botanico",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "irb",
+    "name": "Jardim Botânico do Recife",
+    "category": "Ao ar livre",
+    "area": "Curado",
+    "address": "BR-232, s/n",
+    "lat": -8.076034,
+    "lon": -34.966685,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "leaf.fill"
+      }
+    ],
+    "desc": "Um remanescente de Mata Atlântica no Curado funciona como museu vivo. As trilhas levam a orquídeas, bromélias, cactos e plantas medicinais.",
+    "hours": "Ter a dom, 9h às 15h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Reserve uma pausa para o jardim sensorial e o meliponário, onde vivem abelhas sem ferrão.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 18,
+    "tags": "Jardim natureza",
+    "approximate": false
+  },
+  {
+    "id": "bonecos",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Embaixada dos Bonecos Gigantes",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Rua do Bom Jesus, 183",
+    "lat": -8.061972,
+    "lon": -34.871546,
+    "photos": [
+      {
+        "key": "guia_bonecos",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 18",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Desde 2009, a Embaixada revela como são feitos e conduzidos os gigantes do Carnaval. Entre quase cem personagens estão Luiz Gonzaga, Chico Science e Alceu Valença.",
+    "hours": "Seg a dom, 8h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Tente reconhecer os músicos pelos figurinos e veja como os bonequeiros sustentam cada personagem.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 18,
+    "tags": "Museu",
+    "approximate": false
+  },
+  {
+    "id": "sinagoga",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Sinagoga Kahal Zur Israel",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Rua do Bom Jesus, 197",
+    "lat": -8.061891,
+    "lon": -34.871362,
+    "photos": [
+      {
+        "key": "guia_sinagoga",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 19",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "No século XVII, durante a ocupação holandesa, funcionou aqui a primeira sinagoga das Américas. Documentos e achados arqueológicos registram a presença judaica no Recife.",
+    "hours": "Ter a sex, 9h às 16h50. Dom, 11h às 17h50.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure os vestígios do mikvá, o espaço de banho ritual judaico encontrado nas escavações.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 19,
+    "tags": "Museu",
+    "approximate": false
+  },
+  {
+    "id": "helder",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Memorial Dom Hélder Câmara",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua das Fronteiras, 2",
+    "lat": -8.058695,
+    "lon": -34.897094,
+    "photos": [
+      {
+        "key": "guia_helder",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 19",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "A restauração da Igreja das Fronteiras deu origem ao memorial. Livros, móveis e fotografias preservam o cotidiano do arcebispo na antiga residência.",
+    "hours": "Ter a sex, 8h30 às 11h30 e 13h30 às 16h. Dom, 9h às 11h e 12h às 13h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "A Casinha das Fronteiras faz parte do conjunto. Confira os horários da casa e da igreja.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 19,
+    "tags": "Memorial memoriais",
+    "approximate": false
+  },
+  {
+    "id": "pmpe",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu da Polícia Militar de Pernambuco",
+    "category": "Cultura",
+    "area": "Derby",
+    "address": "Praça do Derby, s/n",
+    "lat": -8.05673,
+    "lon": -34.901034,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "shield.fill"
+      }
+    ],
+    "desc": "Desde 1978, o museu guarda objetos e documentos incorporados ao patrimônio da Polícia Militar de Pernambuco ao longo dos anos.",
+    "hours": "Seg a sex, 8h30 às 11h e 13h30 às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "O espaço fica dentro do Quartel do Comando Geral. Verifique as regras de identificação para entrar.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 20,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "letras",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Museu da Academia Pernambucana de Letras",
+    "category": "Cultura",
+    "area": "Graças",
+    "address": "Av. Rui Barbosa, 1596",
+    "lat": -8.039378,
+    "lon": -34.903899,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "pencil.tip"
+      }
+    ],
+    "desc": "O Solar de Ponte d’Uchôa reconstitui ambientes do século XIX. Obras de arte, móveis e doações contam a história da Academia, fundada em 1901.",
+    "hours": "Qua a dom, 9h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe os detalhes neoclássicos do solar antes de entrar na exposição permanente.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 20,
+    "tags": "Museu museus",
+    "approximate": false
+  },
+  {
+    "id": "porto",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu do Porto do Recife",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Praça da Comunidade Luso Brasileira, 70",
+    "lat": -8.053599,
+    "lon": -34.870552,
+    "photos": [
+      {
+        "key": "guia_porto",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 20",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Aberto em 2022, o museu mostra as transformações do porto. A exposição Memória das Pedras inclui 28 fotografias originais de Francisco du Bocage, do início do século XX.",
+    "hours": "Seg a sex, 10h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Compare as fotografias das obras do porto com a paisagem dos armazéns de hoje.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 20,
+    "tags": "Museu museus",
+    "approximate": true
+  },
+  {
+    "id": "unicap",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu de Arqueologia e Ciências Naturais da UNICAP",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Av. Oliveira Lima, 824",
+    "lat": -8.056568,
+    "lon": -34.887968,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "globe.americas.fill"
+      }
+    ],
+    "desc": "Desde 1987, o museu investiga a pré-história e a natureza de Pernambuco. No Palácio da Soledade, achados arqueológicos contam sobre os primeiros habitantes da região.",
+    "hours": "Ter a sex, 9h às 16h. Sáb, 9h às 12h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "As exposições Do Passado ao Presente e Do Mar ao Sertão ligam comunidades, paisagens e biomas.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 21,
+    "tags": "Museu museus arqueologia",
+    "approximate": false
+  },
+  {
+    "id": "justica",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Memorial da Justiça de Pernambuco",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Av. Militar",
+    "lat": -8.054755,
+    "lon": -34.870325,
+    "photos": [
+      {
+        "key": "guia_justica",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 21",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Na antiga Estação do Brum, registros judiciais e uma biblioteca especializada permitem acompanhar a história do Judiciário pernambucano.",
+    "hours": "Seg a sex, 8h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Além da pesquisa no arquivo, há exposições artísticas e eventos culturais. Confira o calendário.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 21,
+    "tags": "Memorial memoriais",
+    "approximate": false
+  },
+  {
+    "id": "doisIrmaos",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Museu de Ciências Naturais do Parque Dois Irmãos",
+    "category": "Cultura",
+    "area": "Dois Irmãos",
+    "address": "Praça Farias Neves, s/n",
+    "lat": -8.015688,
+    "lon": -34.944146,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "tortoise.fill"
+      }
+    ],
+    "desc": "O museu recria habitats da Mata Atlântica para mostrar a fauna e a flora de Pernambuco. A coleção inclui insetos, répteis e mamíferos preservados.",
+    "hours": "Ter a dom, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "O endereço leva ao parque. Verifique na entrada se a sala do museu está aberta.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 22,
+    "tags": "Museu museus",
+    "approximate": true
+  },
+  {
+    "id": "compesa",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu Universo Compesa",
+    "category": "Cultura",
+    "area": "Santo Amaro",
+    "address": "Av. Dr. Jayme da Fonte",
+    "lat": -8.039823,
+    "lon": -34.878747,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte do guia",
+        "symbol": "drop.fill"
+      }
+    ],
+    "desc": "Desde 2016, o museu registra a história do saneamento em Pernambuco. Mapas, vídeos e experiências interativas mostram o caminho da água até as casas.",
+    "hours": "Seg a sex, 8h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Há também um acervo digital gratuito. Confirme o acesso ao espaço físico antes de sair.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 22,
+    "tags": "Museu museus",
+    "approximate": true
+  },
+  {
+    "id": "nabuco",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu Palácio Joaquim Nabuco",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua da Aurora, 631",
+    "lat": -8.058467,
+    "lon": -34.879702,
+    "photos": [
+      {
+        "key": "guia_nabuco",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 22",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Sob a cúpula dourada da Rua da Aurora, o Museu do Poder Legislativo preserva móveis, obras de arte e registros parlamentares que remontam a 1829.",
+    "hours": "Com agendamento prévio.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Agende antes de ir. Observe os detalhes do antigo plenário e a cúpula vista da outra margem do rio.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 22,
+    "tags": "Museu museus",
+    "approximate": true
+  },
+  {
+    "id": "democracia",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Memorial da Democracia de Pernambuco",
+    "category": "Cultura",
+    "area": "Casa Amarela",
+    "address": "Estr. do Arraial, 3259",
+    "lat": -8.028056,
+    "lon": -34.911486,
+    "photos": [
+      {
+        "key": "guia_democracia",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 23",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Cinco salas reúnem relatos, documentos e fotos sobre as lutas por liberdade em Pernambuco, da resistência à escravidão à oposição à ditadura militar.",
+    "hours": "Ter a sáb, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Reserve tempo para os depoimentos e para a história do Movimento de Cultura Popular.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 23,
+    "tags": "Memorial memoriais",
+    "approximate": true
+  },
+  {
+    "id": "comercio",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Palácio do Comércio de Pernambuco",
+    "category": "Cultura",
+    "area": "Recife Antigo",
+    "address": "Praça Rio Branco, 18",
+    "lat": -8.062882,
+    "lon": -34.8715,
+    "photos": [
+      {
+        "key": "guia_comercio",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 23",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Na Praça Rio Branco fica a sede da Associação Comercial de Pernambuco. Fundada em 1839, a entidade acompanhou as mudanças do comércio na cidade portuária.",
+    "hours": "Qui a sáb, 9h às 16h30. Dom, 13h às 18h30.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe a fachada a partir do Marco Zero e confirme quais ambientes internos recebem visitantes.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 23,
+    "tags": "Centro cultural",
+    "approximate": true
+  },
+  {
+    "id": "imip",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Museu do IMIP",
+    "category": "Cultura",
+    "area": "Boa Vista",
+    "address": "Rua dos Coelhos, 300",
+    "lat": -8.066491,
+    "lon": -34.890667,
+    "photos": [
+      {
+        "key": "arteMuseus",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 4",
+        "license": "Arte do guia",
+        "symbol": "cross.case.fill"
+      }
+    ],
+    "desc": "A antiga farmácia do Hospital Pedro II virou museu em 2010. Objetos e documentos contam a história do IMIP e de seu fundador, o médico Fernando Figueira.",
+    "hours": "Seg a qui, 9h às 17h. Sex, 9h às 16h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "O museu fica em um complexo hospitalar. Confirme a entrada de visitantes e a agenda educativa.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 23,
+    "tags": "Museu museus",
+    "approximate": true
+  },
+  {
+    "id": "amparo",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Amparo 60",
+    "category": "Galerias",
+    "area": "Boa Viagem",
+    "address": "Rua Professor Eduardo Wanderley Filho, 187 - 3º andar",
+    "lat": -8.111477,
+    "lon": -34.894047,
+    "photos": [
+      {
+        "key": "guia_amparo",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 25",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Desde 1998, a Amparo 60 aproxima artistas pernambucanos de outras gerações da arte contemporânea. A galeria recebe mostras, oficinas e projetos curatoriais.",
+    "hours": "Seg a sex, 10h às 19h. Sáb, 10h às 15h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Entre pela Dona Santa e suba ao terceiro andar. A Número Galeria fica no segundo.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 25,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "janete",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Galeria Janete Costa",
+    "category": "Galerias",
+    "area": "Boa Viagem",
+    "address": "Rua Setúbal, 1023",
+    "lat": -8.140948,
+    "lon": -34.903694,
+    "photos": [
+      {
+        "key": "guia_janete",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 26",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Oscar Niemeyer desenhou um salão de pé-direito duplo para receber obras de grande escala. A escada helicoidal faz parte da experiência de ver a exposição.",
+    "hours": "Qua a dom, 11h às 20h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Se o mezanino estiver aberto, suba para observar as obras de outro ângulo.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 26,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "hacker",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Instituto Marcos Hacker de Melo",
+    "category": "Galerias",
+    "area": "Boa Viagem",
+    "address": "Rua Ten. João Cícero, 258",
+    "lat": -8.113058,
+    "lon": -34.89413,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "music.mic"
+      }
+    ],
+    "desc": "Fundado em 2021, o instituto reúne artes visuais, teatro e música em um centro cultural dedicado à inclusão e à convivência.",
+    "hours": "Seg a dom, 9h às 19h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "As atividades vão de oficinas a espetáculos. Confira se o evento escolhido exige inscrição.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 26,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "caixa",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "CAIXA Cultural Recife",
+    "category": "Galerias",
+    "area": "Recife Antigo",
+    "address": "Av. Alfredo Lisboa, 505",
+    "lat": -8.062642,
+    "lon": -34.871293,
+    "photos": [
+      {
+        "key": "guia_caixa",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 26",
+        "license": "Arte do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Junto ao Marco Zero, o espaço recebe mostras de arte, espetáculos e oficinas sobre a cultura e a memória brasileiras.",
+    "hours": "Ter a sáb, 10h às 20h. Dom, 10h às 18h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Confira a retirada de ingressos para o teatro e a programação educativa das exposições.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 26,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "christal",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Christal Galeria",
+    "category": "Galerias",
+    "area": "Pina",
+    "address": "Estrada Jeremias Bastos, 266",
+    "lat": -8.092508,
+    "lon": -34.884386,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "hand.raised.fill"
+      }
+    ],
+    "desc": "O gesto de criar com as mãos liga as obras da Christal. As exposições exploram técnicas artesanais, memória e saberes indígenas e afro-brasileiros.",
+    "hours": "Seg a sex, 10h às 18h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Observe como a escolha da matéria e as marcas deixadas pelas mãos contam histórias de território e ancestralidade.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 27,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "arteMaior",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Arte Maior Galeria",
+    "category": "Galerias",
+    "area": "Boa Viagem",
+    "address": "Av. Conselheiro Aguiar, 1472, loja 63",
+    "lat": -8.103213,
+    "lon": -34.888149,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "photo.on.rectangle"
+      }
+    ],
+    "desc": "Desde 1979, a galeria já realizou mais de 150 exposições de artistas regionais e nacionais. Publicações e leilões também fazem parte da sua história.",
+    "hours": "Seg a sex, 9h30 às 18h30. Sáb, 9h às 13h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Pergunte pelas gravuras e obras originais disponíveis no acervo.",
+    "site": "https://artemaior.com.br/",
+    "link": "Site da galeria",
+    "page": 27,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "galeriaMarco",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Galeria Marco Zero",
+    "category": "Galerias",
+    "area": "Boa Viagem",
+    "address": "Av. Domingos Ferreira, 3393",
+    "lat": -8.118535,
+    "lon": -34.896986,
+    "photos": [
+      {
+        "key": "guia_galeriaMarco",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 27",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Fundada em 2021, a galeria reúne gerações de artistas brasileiros em mostras de artes visuais, encontros e atividades de formação.",
+    "hours": "Seg a sex, 10h às 19h. Sáb, 10h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "A galeria fica em Boa Viagem. O endereço e os horários aqui seguem o site da casa, que diverge do guia impresso.",
+    "site": "https://galeriamarcozero.com.br/",
+    "link": "Site da galeria",
+    "page": 27,
+    "tags": "Galeria arte exposições",
+    "approximate": true
+  },
+  {
+    "id": "arts180",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "180Arts",
+    "category": "Galerias",
+    "area": "Recife Antigo",
+    "address": "Rua da Guia, 207 - 1º andar",
+    "lat": -8.061066,
+    "lon": -34.871712,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "sparkles"
+      }
+    ],
+    "desc": "A galeria abre espaço para artistas emergentes e coloca diferentes linguagens contemporâneas em diálogo no Recife Antigo.",
+    "hours": "Seg a sex, 11h às 18h30. Dom, 14h às 18h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure a entrada para o primeiro andar na Rua da Guia e veja quais artistas estão em cartaz.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 28,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "ceci",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Ceci Galeria",
+    "category": "Galerias",
+    "area": "Graças",
+    "address": "Rua do Futuro, 858 - Sala 7",
+    "lat": -8.037934,
+    "lon": -34.902219,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "square.on.circle.fill"
+      }
+    ],
+    "desc": "Na Rua do Futuro, exposições e projetos culturais aproximam artistas de diferentes trajetórias e apresentam novas formas de expressão visual.",
+    "hours": "Seg a sex, 8h às 14h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "O espaço fica na sala 7 e o horário do guia se concentra na manhã e no começo da tarde.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 28,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "plural",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Arte Plural Galeria",
+    "category": "Galerias",
+    "area": "Recife Antigo",
+    "address": "Rua da Moeda, 140",
+    "lat": -8.064495,
+    "lon": -34.873201,
+    "photos": [
+      {
+        "key": "guia_plural",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 28",
+        "license": "Foto do guia",
+        "symbol": null
+      }
+    ],
+    "desc": "Desde 2005, a fachada da Rua da Moeda dá acesso a exposições de artes visuais, com destaque para a fotografia e a produção pernambucana.",
+    "hours": "Seg a sex, 9h às 18h. Sáb, 14h às 18h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Confira as mostras e os encontros com artistas. O Coletivo Raiz fica na mesma rua.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 28,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "numero",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Número Galeria",
+    "category": "Galerias",
+    "area": "Boa Viagem",
+    "address": "Rua Professor Eduardo Wanderley Filho, 187 - 2º andar",
+    "lat": -8.111477,
+    "lon": -34.894047,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "number"
+      }
+    ],
+    "desc": "A especialidade da galeria é a arte múltipla. Cada obra nasce em uma tiragem limitada de exemplares assinados e numerados pelo artista.",
+    "hours": "Seg a sex, 10h às 19h. Sáb, 10h às 15h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Repare na fração anotada em cada obra. Ela identifica o exemplar e o tamanho da edição.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 28,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "maumau",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Maumau",
+    "category": "Galerias",
+    "area": "Espinheiro",
+    "address": "Rua Nicarágua, 173",
+    "lat": -8.048729,
+    "lon": -34.894654,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "paintbrush.fill"
+      }
+    ],
+    "desc": "Uma casa de 1938 preserva a arquitetura original e abriga galeria, ateliês e residência artística. A criação independente orienta exposições e encontros.",
+    "hours": "Consultar programação e agenda de visita.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Consulte a agenda antes de visitar. A casa funciona de acordo com as atividades programadas.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 29,
+    "tags": "Galeria arte exposições",
+    "approximate": true
+  },
+  {
+    "id": "raiz",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Coletivo Raiz",
+    "category": "Galerias",
+    "area": "Recife Antigo",
+    "address": "Rua da Moeda, 71",
+    "lat": -8.06477,
+    "lon": -34.872556,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "person.2.fill"
+      }
+    ],
+    "desc": "Na Rua da Moeda, artistas e produtores se reúnem para criar projetos coletivos com a comunidade. Os encontros aproximam diferentes linguagens da cena independente.",
+    "hours": "Qua a dom, 13h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Veja quais atividades colaborativas estão abertas ao público no dia do seu passeio.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 29,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "garrido",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "norte",
+    "name": "Galeria Garrido",
+    "category": "Galerias",
+    "area": "Santana",
+    "address": "Rua Samuel de Farias, 245",
+    "lat": -8.039887,
+    "lon": -34.914937,
+    "photos": [
+      {
+        "key": "arteGalerias",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 24",
+        "license": "Arte do guia",
+        "symbol": "photo.artframe"
+      }
+    ],
+    "desc": "Desde 2018, uma antiga residência põe em diálogo a arte moderna pernambucana e a produção de artistas emergentes. A galeria também promove residências e publicações.",
+    "hours": "Seg a sex, 9h às 17h.",
+    "price": "Consulte o espaço sobre ingresso e gratuidade.",
+    "hint": "Procure os cursos e os encontros sobre colecionismo e observe como as obras ocupam os antigos cômodos.",
+    "site": null,
+    "link": "Guia de museus e galerias",
+    "page": 29,
+    "tags": "Galeria arte exposições",
+    "approximate": false
+  },
+  {
+    "id": "leite",
+    "free": false,
+    "route": null,
+    "instagram": "restauranteleite",
+    "zone": "centro",
+    "name": "Restaurante Leite",
+    "category": "Restaurantes",
+    "area": "Santo Antônio",
+    "address": "Praça Joaquim Nabuco, 147",
+    "lat": -8.064934,
+    "lon": -34.88132,
+    "photos": [
+      {
+        "key": "sabor_leite0",
+        "author": "Galeria de Restaurante Leite no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/87/f6/6a/entrada-do-restaurante.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_leite1",
+        "author": "Galeria de Restaurante Leite no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/d1/8d/d6/20210402-142947-largejpg.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Desde 1882, a casa serve almoço na Praça Joaquim Nabuco. No salão de toalhas brancas, peixes e pratos clássicos dividem a atenção com a cartola pernambucana.",
+    "hours": "Dom a sex, 11h às 16h.",
+    "price": "Faixa alta",
+    "hint": "Guarde espaço para a sobremesa de banana, queijo, açúcar e canela. A Casa da Cultura fica a uma curta caminhada.",
+    "site": "https://guia.melhoresdestinos.com.br/onde-comer-recife-restaurantes.html",
+    "link": "Guia Melhores Destinos",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false,
+    "reference": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d1084920-Reviews-Restaurante_Leite-Recife_State_of_Pernambuco.html"
+  },
+  {
+    "id": "moendo",
+    "free": false,
+    "route": null,
+    "instagram": "moendonalaje",
+    "zone": "centro",
+    "name": "Moendo na Laje",
+    "category": "Restaurantes",
+    "area": "Recife Antigo",
+    "address": "Av. Alfredo Lisboa, 810, 7º andar",
+    "lat": -8.059281,
+    "lon": -34.87003,
+    "photos": [
+      {
+        "key": "sabor_moendo1",
+        "author": "Galeria de Moendo na Laje no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/a3/5b/58/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_moendo0",
+        "author": "Galeria de Moendo na Laje no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/9d/57/b5/lugar-sensacional-com.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_moendo2",
+        "author": "Galeria de Moendo na Laje no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/9d/57/b0/lugar-sensacional-com.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Do alto do Moinho Recife, o chef Rapha Vasconcellos aproxima as cozinhas do Nordeste e do Mediterrâneo. Das janelas dá para acompanhar a curva do porto.",
+    "hours": "Ter a sáb, 11h30 à meia-noite. Dom, 11h30 às 20h.",
+    "price": "Faixa intermediária",
+    "hint": "Para ver a luz mudar sobre o mar, consulte a disponibilidade de mesas junto às janelas no fim da tarde.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d25305995-Reviews-Moendo_Na_Laje-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false
+  },
+  {
+    "id": "bode",
+    "free": false,
+    "route": null,
+    "instagram": "bodedono",
+    "zone": "boa",
+    "name": "Bode do Nô",
+    "category": "Restaurantes",
+    "area": "Boa Viagem",
+    "address": "Rua Dr. João Guilherme Pontes Sobrinho, 245",
+    "lat": -8.124535,
+    "lon": -34.90441,
+    "photos": [
+      {
+        "key": "sabor_bode1",
+        "author": "Galeria de Bode do Nô no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/68/2e/b8/paes-recheados-nos-sabores.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_bode0",
+        "author": "Galeria de Bode do Nô no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/3c/fd/05/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_bode2",
+        "author": "Galeria de Bode do Nô no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/68/2e/b9/porcao-de-bolinhos-de.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Seu Nô e dona Maria começaram com uma barraca de petiscos em 1991. Na unidade de Boa Viagem, a buchada de bode e a carne de sol mantêm a cozinha do interior na mesa.",
+    "hours": "Dom a qui, 11h à 1h. Sex e sáb, 11h às 2h.",
+    "price": "Faixa intermediária",
+    "hint": "Pergunte pelo tamanho das porções antes de escolher os acompanhamentos. Há outras unidades na região.",
+    "site": "https://bodedono.com.br/",
+    "link": "Site da casa",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false,
+    "reference": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d11852967-Reviews-Bode_Do_No_Boa_Viagem-Recife_State_of_Pernambuco.html"
+  },
+  {
+    "id": "entre",
+    "free": false,
+    "route": null,
+    "instagram": "entreamigos.praia",
+    "zone": "boa",
+    "name": "Entre Amigos Praia",
+    "category": "Restaurantes",
+    "area": "Pina",
+    "address": "Av. Boa Viagem, 760",
+    "lat": -8.09826,
+    "lon": -34.883915,
+    "photos": [
+      {
+        "key": "sabor_entre2",
+        "author": "Galeria de Entre Amigos Praia no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/9e/1f/26/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_entre0",
+        "author": "Galeria de Entre Amigos Praia no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/c2/2e/be/entre-amigos-praia-ambiente.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_entre1",
+        "author": "Galeria de Entre Amigos Praia no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1d/d0/01/8d/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "A varanda fica de frente para a orla. Peixes, bobó e risotos de frutos do mar acompanham a vista das ondas do outro lado da avenida.",
+    "hours": "Dom a qui, 11h à meia-noite. Sex e sáb, 11h à 1h.",
+    "price": "Faixa intermediária",
+    "hint": "Ao reservar, especifique a unidade Praia e confirme se há lugar na varanda.",
+    "site": "https://guia.melhoresdestinos.com.br/vida-noturna-recife.html",
+    "link": "Guia Melhores Destinos",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false,
+    "reference": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d4472801-Reviews-Entre_Amigos_Praia-Recife_State_of_Pernambuco.html"
+  },
+  {
+    "id": "tioPepe",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Tio Pepe",
+    "category": "Restaurantes",
+    "area": "Boa Viagem",
+    "address": "Rua Almirante Tamandaré, 170",
+    "lat": -8.134059,
+    "lon": -34.908344,
+    "photos": [
+      {
+        "key": "sabor_tioPepe1",
+        "author": "Galeria de Tio Pepe no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/dc/64/0c/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_tioPepe0",
+        "author": "Galeria de Tio Pepe no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/13/c1/a4/6e/carne-de-sol-serve-ate.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "O espanhol José Garrido Cid abriu a casa em 1964. A cozinha nordestina aparece no almoço em pratos como carne de sol na brasa e pescada com arroz de camarão.",
+    "hours": "Ter a sex, 11h30 às 16h. Sáb e dom, 11h30 às 16h30.",
+    "price": "Faixa intermediária",
+    "hint": "A casa só abre para almoço. Confira se o prato escolhido pode ser dividido.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d3505223-Reviews-Restaurante_Tio_Pepe-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false
+  },
+  {
+    "id": "parraxaxa",
+    "free": false,
+    "route": null,
+    "instagram": "parraxaxa",
+    "zone": "boa",
+    "name": "Parraxaxá",
+    "category": "Restaurantes",
+    "area": "Boa Viagem",
+    "address": "Av. Fernando Simões Barbosa, 1200",
+    "lat": -8.127921,
+    "lon": -34.90202,
+    "photos": [
+      {
+        "key": "sabor_parraxaxa0",
+        "author": "Galeria de Parraxaxá no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/70/b5/c0/parraxaxa.jpg?w=700&h=-1&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_parraxaxa1",
+        "author": "Galeria de Parraxaxá no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/c1/4c/5b/20160226-143906-largejpg.jpg?w=700&h=-1&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_parraxaxa2",
+        "author": "Galeria de Parraxaxá no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/0c/f6/d7/photo1jpg.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Na unidade de Boa Viagem, um bufê de comida regional permite provar várias receitas nordestinas na mesma refeição. A decoração lembra uma casa do interior.",
+    "hours": "Todos os dias, 11h30 às 22h.",
+    "price": "Faixa intermediária",
+    "hint": "Dê uma volta pelas travessas antes de montar o prato e procure as sobremesas regionais.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d1064887-Reviews-Parraxaxa-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false
+  },
+  {
+    "id": "adega",
+    "free": false,
+    "route": null,
+    "instagram": "adegadofuturo",
+    "zone": "norte",
+    "name": "Adega do Futuro",
+    "category": "Restaurantes",
+    "area": "Graças",
+    "address": "Rua do Futuro, 634",
+    "lat": -8.039385,
+    "lon": -34.90097,
+    "photos": [
+      {
+        "key": "sabor_adega0",
+        "author": "Galeria de Adega do Futuro no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/0f/3b/8e/adega-1.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_adega1",
+        "author": "Galeria de Adega do Futuro no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/ca/70/47/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Na Rua do Futuro, a cozinha contemporânea divide o salão com uma coleção de vinhos. É possível experimentar diferentes rótulos em taça.",
+    "hours": "Ter a sáb, 11h30 às 23h. Dom, 11h30 às 17h.",
+    "price": "Faixa alta",
+    "hint": "Confira as opções e os preços por taça antes de pedir uma harmonização.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d22888788-Reviews-Adega_Do_Futuro-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite almoço cozinha",
+    "approximate": false
+  },
+  {
+    "id": "mamulengo",
+    "free": false,
+    "route": null,
+    "instagram": "barteatromamulengo",
+    "zone": "centro",
+    "name": "Bar Teatro Mamulengo",
+    "category": "Bares",
+    "area": "Recife Antigo",
+    "address": "Rua da Guia, 207, Praça do Arsenal",
+    "lat": -8.061115,
+    "lon": -34.871544,
+    "photos": [
+      {
+        "key": "sabor_mamulengo1",
+        "author": "Galeria de Bar Teatro Mamulengo no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/3e/36/ef/photo3jpg.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_mamulengo0",
+        "author": "Galeria de Bar Teatro Mamulengo no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/ee/f8/0f/20160417-182020-largejpg.jpg?w=700&h=-1&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_mamulengo2",
+        "author": "Galeria de Bar Teatro Mamulengo no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/19/8f/28/20160501-160927-largejpg.jpg?w=700&h=-1&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Na Praça do Arsenal, bonecos e referências ao teatro popular ocupam um sobrado colorido. As mesas na rua põem o bar no meio da movimentação do bairro.",
+    "hours": "Consulte a programação da casa.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Combine com o Paço do Frevo. Consulte a programação musical e o valor do couvert.",
+    "site": "https://guia.melhoresdestinos.com.br/vida-noturna-recife.html",
+    "link": "Guia Melhores Destinos",
+    "tags": "gastronomia comer comida noite bar boteco",
+    "approximate": false,
+    "reference": "https://www.tripadvisor.com.br/Attraction_Review-g304560-d6642659-Reviews-Bar_Teatro_Mamulengo-Recife_State_of_Pernambuco.html"
+  },
+  {
+    "id": "cia",
+    "free": false,
+    "route": null,
+    "instagram": "ciadochopp",
+    "zone": "boa",
+    "name": "Cia do Chopp",
+    "category": "Bares",
+    "area": "Boa Viagem",
+    "address": "Av. Conselheiro Aguiar, 2775, Galeria Portus Calle",
+    "lat": -8.113714,
+    "lon": -34.892742,
+    "photos": [
+      {
+        "key": "sabor_cia2",
+        "author": "Galeria de Cia do Chopp no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/8a/5b/e5/local-agradavel-bom-atendiment.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_cia1",
+        "author": "Galeria de Cia do Chopp no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/4a/85/a9/diversidade-com-qualidade.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_cia0",
+        "author": "Galeria de Cia do Chopp no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/38/4a/9c/no-cia-do-chopp-voce.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Desde 1984, o boteco de esquina reúne amigos em torno de chope e petiscos. Camarões e pratos de carne aparecem entre as opções para compartilhar.",
+    "hours": "Dom a qui, 11h à meia-noite. Sex e sáb, 11h à 1h.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Procure a unidade da esquina com a Rua Tenente João Cícero e confira a agenda de música ao vivo.",
+    "site": "https://guia.melhoresdestinos.com.br/vida-noturna-recife.html",
+    "link": "Guia Melhores Destinos",
+    "tags": "gastronomia comer comida noite bar boteco chopp cerveja",
+    "approximate": false,
+    "reference": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d7786917-Reviews-Cia_do_Chopp-Recife_State_of_Pernambuco.html"
+  },
+  {
+    "id": "caldinho",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "boa",
+    "name": "Caldinho do Nenen",
+    "category": "Bares",
+    "area": "Pina",
+    "address": "Rua Nogueira de Souza, 375",
+    "lat": -8.087571,
+    "lon": -34.889557,
+    "photos": [
+      {
+        "key": "sabor_caldinho0",
+        "author": "Galeria de Caldinho do Nenen no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/2a/c2/f6/os-caldinhos-mais-famosos.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_caldinho2",
+        "author": "Galeria de Caldinho do Nenen no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/2a/c2/f5/a-famosa-carne-de-sol.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "O petisco que dá nome à casa chega em copos pequenos. No Pina, o caldinho de polvo divide a mesa com carne de sol e arroz de costela.",
+    "hours": "Dom a qui, 11h à 1h. Sex e sáb, 11h às 2h.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Pergunte pelos sabores de caldinho do dia antes de escolher um prato maior.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d3473950-Reviews-Caldinho_do_Nenen-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite bar boteco",
+    "approximate": false
+  },
+  {
+    "id": "rooftop",
+    "free": false,
+    "route": null,
+    "instagram": "caisrooftop",
+    "zone": "centro",
+    "name": "Cais Rooftop Lounge",
+    "category": "Bares",
+    "area": "Recife Antigo",
+    "address": "Av. Alfredo Lisboa, 4, cobertura do Cais do Sertão",
+    "lat": -8.061093,
+    "lon": -34.870354,
+    "photos": [
+      {
+        "key": "sabor_rooftop0",
+        "author": "Galeria de Cais Rooftop Lounge no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/df/d1/90/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_rooftop1",
+        "author": "Galeria de Cais Rooftop Lounge no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/2c/75/fa/feijoada-pernambucana.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_rooftop2",
+        "author": "Galeria de Cais Rooftop Lounge no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/df/d1/0e/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Sobre o museu Cais do Sertão, o terraço oferece outra vista do Recife Antigo. O fim da tarde rende uma pausa para drinques e petiscos diante da cidade.",
+    "hours": "Seg a qua, 12h à meia-noite. Qui a sáb, 12h à 1h. Dom, 12h às 23h.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "O bar tem acesso e horários próprios. Confirme a cobrança para entrar na área externa.",
+    "site": "https://www.viajenaviagem.com/destino/recife/onde-comer/",
+    "link": "Viaje na Viagem",
+    "tags": "gastronomia comer comida noite bar boteco",
+    "approximate": false,
+    "reference": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d19839580-Reviews-Cais_Rooftop_Lounge-Recife_State_of_Pernambuco.html"
+  },
+  {
+    "id": "cuscuz",
+    "free": false,
+    "route": null,
+    "instagram": "bardocuscuzrecife",
+    "zone": "boa",
+    "name": "Bar do Cuscuz",
+    "category": "Bares",
+    "area": "Boa Viagem",
+    "address": "Av. Fernando Simões Barbosa, 170",
+    "lat": -8.119002,
+    "lon": -34.901592,
+    "photos": [
+      {
+        "key": "sabor_cuscuz1",
+        "author": "Galeria de Bar do Cuscuz no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/6e/22/c8/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_cuscuz0",
+        "author": "Galeria de Bar do Cuscuz no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/07/5f/4a/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_cuscuz2",
+        "author": "Galeria de Bar do Cuscuz no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/cc/b6/97/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "O cuscuz de milho ganha acompanhamentos de uma refeição inteira. O salão amplo de Boa Viagem recebe grupos para almoços e noites de petiscos.",
+    "hours": "Dom a qui, 11h à 1h. Sex e sáb, 11h às 2h.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Pergunte pelas opções de cobertura do cuscuz e pelo tamanho dos pratos para dividir.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d25354947-Reviews-BAR_DO_CUSCUZ_RECIFE_PE-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite bar boteco",
+    "approximate": false
+  },
+  {
+    "id": "frege",
+    "free": false,
+    "route": null,
+    "instagram": null,
+    "zone": "centro",
+    "name": "Frege Bar e Restaurante",
+    "category": "Bares",
+    "area": "Recife Antigo",
+    "address": "Av. Rio Branco, 155",
+    "lat": -8.062877,
+    "lon": -34.872913,
+    "photos": [
+      {
+        "key": "sabor_frege0",
+        "author": "Galeria de Frege Bar e Restaurante no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/ca/36/90/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_frege1",
+        "author": "Galeria de Frege Bar e Restaurante no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/ca/36/95/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_frege2",
+        "author": "Galeria de Frege Bar e Restaurante no Tripadvisor",
+        "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/3b/35/ef/caption.jpg?w=700&h=400&s=1",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Na calçada da Rio Branco, dá para estender o almoço até o happy hour. Entre os sabores da casa estão o pastel de vatapá e a moqueca de peixe com camarão.",
+    "hours": "Confirme o horário de almoço e do happy hour.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Combine a parada com o Marco Zero e confirme a disponibilidade de mesas externas.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d27150399-Reviews-Frege_Bar_e_Restaurante-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite bar boteco",
+    "approximate": false
+  },
+  {
+    "id": "beer",
+    "free": false,
+    "route": null,
+    "instagram": "beerdock_recife",
+    "zone": "boa",
+    "name": "BeerDock",
+    "category": "Pubs",
+    "area": "Boa Viagem",
+    "address": "Rua Professor Eduardo Wanderley Filho, 242",
+    "lat": -8.110973,
+    "lon": -34.893948,
+    "photos": [
+      {
+        "key": "sabor_beer0",
+        "author": "BeerDock",
+        "source": "https://www.beerdock.com.br/images/hero-beerdock.webp",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_beer3",
+        "author": "BeerDock",
+        "source": "https://www.beerdock.com.br/images/pratos-e-chopes.webp",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_beer1",
+        "author": "BeerDock",
+        "source": "https://www.beerdock.com.br/images/torneiras.webp",
+        "license": "Imagem de referência · direitos reservados"
+      },
+      {
+        "key": "sabor_beer2",
+        "author": "BeerDock",
+        "source": "https://www.beerdock.com.br/images/ambiente-3038.webp",
+        "license": "Imagem de referência · direitos reservados"
+      }
+    ],
+    "desc": "Quinze torneiras de chope artesanal e um palco de rock dividem a casa de Boa Viagem. Desde 2015, os rótulos mudam conforme os barris que chegam.",
+    "hours": "Ter, 18h às 23h. Qua, 18h à meia-noite. Qui e sex, 18h às 2h. Sáb, 17h às 2h. Dom, 17h às 23h.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Veja a lista de chopes e a agenda de shows no site. Confirme a cobrança de couvert para a noite escolhida.",
+    "site": "https://www.beerdock.com.br/",
+    "link": "Site da casa",
+    "tags": "gastronomia comer comida noite bar cerveja rock música ao vivo",
+    "approximate": false
+  },
+  {
+    "id": "downtown",
+    "free": false,
+    "route": null,
+    "instagram": "downtownpubrecife",
+    "zone": "norte",
+    "name": "Downtown Pub",
+    "category": "Pubs",
+    "area": "Espinheiro",
+    "address": "Rua Conselheiro Portela, 560",
+    "lat": -8.04176,
+    "lon": -34.893515,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "Guia dos Museus e Galerias do Recife · pág. 3",
+        "license": "Arte editorial",
+        "symbol": "guitars"
+      }
+    ],
+    "desc": "O rock dá o tom das noites no Downtown. No Espinheiro, o palco recebe bandas e o público canta junto nos shows de fim de semana.",
+    "hours": "Sextas e sábados, conforme a agenda.",
+    "price": "Confira os preços e o couvert com a casa.",
+    "hint": "Confira a atração e os ingressos no perfil da casa. Use o endereço do Espinheiro, pois há cadastros antigos em outros bairros.",
+    "site": null,
+    "link": "Ver no Tripadvisor",
+    "tags": "gastronomia comer comida noite bar cerveja rock música ao vivo",
+    "approximate": true
+  },
+  {
+    "id": "voar",
+    "name": "VOAR Restaurante",
+    "category": "Restaurantes",
+    "area": "Boa Viagem",
+    "address": "Rua Baltazar Pereira, 130",
+    "lat": -8.1010892,
+    "lon": -34.8864116,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "fork.knife"
+      }
+    ],
+    "desc": "Cozinha contemporânea autoral em Boa Viagem, com pratos na brasa, frutos do mar e coquetéis. Uma opção para almoço ou jantar perto do Primeiro Jardim.",
+    "hours": "Terça a domingo: almoço, 11h45 às 16h; jantar, 19h à meia-noite. Confirme em feriados.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Consulte o cardápio e faça a reserva pelo site da casa.",
+    "site": "https://grupoar2019.com.br/voar/",
+    "link": "Site da casa",
+    "zone": "boa",
+    "tags": "gastronomia comer comida contemporânea frutos do mar drinks jantar almoço",
+    "reference": "https://grupoar2019.com.br/voar/",
+    "instagram": "voarrestaurante.ar",
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "bencao",
+    "name": "Bênção Mar & Vista",
+    "category": "Restaurantes",
+    "area": "Recife Antigo",
+    "address": "Rua Domingos José Martins, 33, Motto by Hilton",
+    "lat": -8.0620332,
+    "lon": -34.8719269,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "wineglass"
+      }
+    ],
+    "desc": "Restaurante no rooftop do Motto by Hilton, com frutos do mar e vista para o Bairro do Recife. O espaço também recebe visitantes que não estão hospedados no hotel.",
+    "hours": "Confirme os horários do restaurante e do rooftop com o hotel.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Procure a recepção do Motto by Hilton para acessar o rooftop e confirme a necessidade de reserva.",
+    "site": "https://www.hilton.com/en/hotels/rececua-motto-recife/",
+    "link": "Site do hotel",
+    "zone": "centro",
+    "tags": "gastronomia comer comida rooftop vista frutos do mar drinks hotel",
+    "reference": "https://jornaldigital.recife.br/2026/02/25/motto-by-hilton-recife-tem-cafe-e-restaurante-abertos-ao-publico-externo-conheca/",
+    "instagram": null,
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "aEmporter",
+    "name": "À Emporter",
+    "category": "Restaurantes",
+    "area": "Poço da Panela",
+    "address": "Rua Antônio Vitrúvio, 50",
+    "lat": -8.0358721,
+    "lon": -34.9254858,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "cup.and.saucer.fill"
+      }
+    ],
+    "desc": "Café, pâtisserie e bistrô no Poço da Panela. Reúne doces, pratos e vinhos para uma pausa no bairro.",
+    "hours": "Consulte os dias e horários de funcionamento com a casa.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Confirme o cardápio e a disponibilidade de mesas antes de sair.",
+    "site": "https://www.instagram.com/a_emporter/",
+    "link": "Perfil da casa",
+    "zone": "norte",
+    "tags": "gastronomia comer comida café cafeteria confeitaria doces bistrô vinho",
+    "reference": "https://www.kwai.com/%40OndeComerEmRecife/video/5233051402156009911",
+    "instagram": "a_emporter",
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "candelaria",
+    "name": "Candelária Bar",
+    "category": "Bares",
+    "area": "Pina",
+    "address": "Av. Herculano Bandeira, 513, Galeria Joana D’Arc",
+    "lat": -8.0884631,
+    "lon": -34.8855775,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "wineglass"
+      }
+    ],
+    "desc": "Bar na Galeria Joana D’Arc, no Pina, com coquetéis, cervejas e petiscos preparados na parrilla.",
+    "hours": "Consulte os horários e a programação no perfil da casa.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Confirme reservas, eventos e eventual cobrança de entrada ou couvert.",
+    "site": "https://www.instagram.com/candelariabar/",
+    "link": "Perfil da casa",
+    "zone": "boa",
+    "tags": "gastronomia comer comida beber noite bar drinks coquetéis cerveja parrilla",
+    "reference": "https://www.youtube.com/watch?v=FN3KvxflEao",
+    "instagram": "candelariabar",
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "gatoGrao",
+    "name": "Gato & Grão",
+    "category": "Restaurantes",
+    "area": "Aflitos",
+    "address": "Rua Quarenta e Oito, 772",
+    "lat": -8.0398313,
+    "lon": -34.8946969,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "cup.and.saucer.fill"
+      }
+    ],
+    "desc": "Cat café nos Aflitos que combina uma parada para café com uma proposta de convivência com gatos.",
+    "hours": "Consulte os horários de funcionamento e de visita aos gatos.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Confira as regras, reservas e valores para acessar o espaço dos gatos; a experiência pode ter cobrança separada.",
+    "site": "https://www.instagram.com/gatoegrao/",
+    "link": "Perfil da casa",
+    "zone": "norte",
+    "tags": "gastronomia comer comida café cafeteria gatos cat café doces",
+    "reference": "https://www.sympla.com.br/evento/cat-pilates-gato-grao/3356136",
+    "instagram": "gatoegrao",
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "infinitoCafe",
+    "name": "Infinito Café & Bistrô",
+    "category": "Restaurantes",
+    "area": "Boa Viagem",
+    "address": "Rua Tenente João Cícero, 258",
+    "lat": -8.1130525,
+    "lon": -34.8941852,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "cup.and.saucer.fill"
+      }
+    ],
+    "desc": "Café e bistrô em Boa Viagem, no mesmo endereço do Instituto Marcos Hacker de Melo. Uma parada para cafés, doces ou uma refeição durante o passeio.",
+    "hours": "Consulte os dias e horários de funcionamento com a casa.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Combine a visita com o instituto e confira o horário do café separadamente.",
+    "site": "https://www.instagram.com/infinito.bistro/",
+    "link": "Perfil da casa",
+    "zone": "boa",
+    "tags": "gastronomia comer comida café cafeteria bistrô doces almoço instituto hacker",
+    "reference": "https://jc.uol.com.br/social1/agenda/2026/05/01/4-cafeterias-estreiam-no-recife-coffee-deste-ano-saiba-quais-sao.html",
+    "instagram": "infinito.bistro",
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "chicaPitanga",
+    "name": "Chica Pitanga",
+    "category": "Restaurantes",
+    "area": "Boa Viagem",
+    "address": "Rua Petrolina, 19",
+    "lat": -8.1309,
+    "lon": -34.90061,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "fork.knife"
+      }
+    ],
+    "desc": "Restaurante em Boa Viagem com buffet variado, reunindo preparações regionais e outras opções para o almoço.",
+    "hours": "Consulte os horários de almoço e jantar com a casa.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Confira o valor do buffet e as opções disponíveis no dia.",
+    "site": "https://www.chicapitanga.com.br/",
+    "link": "Site da casa",
+    "zone": "boa",
+    "tags": "gastronomia comer comida buffet self service almoço regional",
+    "reference": "https://jc.uol.com.br/social1/agenda/2026/05/15/chica-pitanga-anuncia-lancamento-de-lagosta-no-buffet-e-nova-parceria-com-ambev.html",
+    "instagram": null,
+    "approximate": true,
+    "free": false,
+    "route": null
+  },
+  {
+    "id": "reteteu",
+    "name": "Reteteu Comida Honesta",
+    "category": "Restaurantes",
+    "area": "Encruzilhada",
+    "address": "Rua Professor Otávio de Freitas, 256",
+    "lat": -8.0339892,
+    "lon": -34.8936364,
+    "photos": [
+      {
+        "key": "arteAzul",
+        "author": "ApoisVamo Recife · capa ilustrada",
+        "license": "Composição visual do app",
+        "symbol": "fork.knife"
+      }
+    ],
+    "desc": "Cozinha regional na Encruzilhada, com pratos que valorizam sabores pernambucanos e comida de casa.",
+    "hours": "Consulte os dias e horários de funcionamento com a casa.",
+    "price": "Consulte os preços atuais no cardápio da casa.",
+    "hint": "Confirme o cardápio do dia e a disponibilidade de mesas.",
+    "site": "https://www.tripadvisor.com.br/Restaurant_Review-g304560-d10140284-Reviews-Reteteu_Comida_Honesta-Recife_State_of_Pernambuco.html",
+    "link": "Ver no Tripadvisor",
+    "zone": "norte",
+    "tags": "gastronomia comer comida regional pernambucana almoço nordestina",
+    "reference": "https://www.viajenaviagem.com/destino/recife/onde-comer/",
+    "instagram": null,
+    "approximate": true,
+    "free": false,
+    "route": null
+  }
+]
