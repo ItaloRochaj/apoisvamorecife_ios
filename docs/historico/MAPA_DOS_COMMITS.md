@@ -63,3 +63,8 @@ git show --stat HASH_DO_COMMIT
 ```
 
 Não substituir a develop publicada sem confirmar o alvo, preservar a referência anterior e verificar se o remoto avançou. Esta branch não é uma release de produção.
+
+
+## Evidência da última etapa
+
+[Validação final executada](../evidencias/2026-12-31/historico-reorganizado/README.md): 11 testes Swift, 12 testes de regras e 9 testes Auth (incluindo agrupador), todos aprovados, além do preflight local. Esse registro não equivale a validação Apple ou teste de serviços reais.

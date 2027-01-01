@@ -1,0 +1,133 @@
+i  emulators: Starting emulators: firestore
+i  emulators: Detected demo project ID "demo-apoisvamo-sync", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+i  firestore: Firestore Emulator logging to firestore-debug.log
+✔  firestore: Firestore Emulator was started in standard edition.
+✔  firestore: Firestore Emulator UI websocket is running on 9150.
+i  Running script: node --test --test-reporter=tap regras.test.mjs
+TAP version 13
+# [2026-12-31T23:54:53.241Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddef error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# Subtest: sem autenticação não lê nem grava dados pessoais
+ok 1 - sem autenticação não lê nem grava dados pessoais
+  ---
+  duration_ms: 643.906916
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.297Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddf2 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# [2026-12-31T23:54:53.305Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddf3 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# Subtest: conta B não lê, grava ou exclui dados de A
+ok 2 - conta B não lê, grava ou exclui dados de A
+  ---
+  duration_ms: 63.252541
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.391Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddf4 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# Subtest: titular verificado cria, lê e atualiza com revisão crescente
+ok 3 - titular verificado cria, lê e atualiza com revisão crescente
+  ---
+  duration_ms: 85.718125
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.416Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddf6 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# [2026-12-31T23:54:53.437Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddf8 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# Subtest: conta não verificada não cria nem atualiza conteúdo ativo
+ok 4 - conta não verificada não cria nem atualiza conteúdo ativo
+  ---
+  duration_ms: 46.137875
+  type: 'test'
+  ...
+# Subtest: não há listagem de usuários, nem mesmo pelo próprio titular
+ok 5 - não há listagem de usuários, nem mesmo pelo próprio titular
+  ---
+  duration_ms: 40.849542
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.498Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddfb error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L45
+# [2026-12-31T23:54:53.508Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddfd error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L45
+# Subtest: catálogo e caminhos não previstos são fechados para o cliente
+ok 6 - catálogo e caminhos não previstos são fechados para o cliente
+  ---
+  duration_ms: 29.403083
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.529Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddfe error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# [2026-12-31T23:54:53.538Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826ddff error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# [2026-12-31T23:54:53.547Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de00 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# [2026-12-31T23:54:53.556Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de01 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# Subtest: campos adicionais, schema incorreto e horário inventado são rejeitados
+ok 7 - campos adicionais, schema incorreto e horário inventado são rejeitados
+  ---
+  duration_ms: 48.031834
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.581Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de02 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# [2026-12-31T23:54:53.596Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de03 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# Subtest: limites do conteúdo e avatar são aplicados no servidor
+ok 8 - limites do conteúdo e avatar são aplicados no servidor
+  ---
+  duration_ms: 40.666667
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.627Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de05 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'delete' @ L41, false for 'delete' @ L45
+# Subtest: remoção física pelo cliente é negada para preservar a barreira de exclusão
+ok 9 - remoção física pelo cliente é negada para preservar a barreira de exclusão
+  ---
+  duration_ms: 30.90475
+  type: 'test'
+  ...
+# Subtest: titular pode excluir mesmo sem verificação, sem deixar conteúdo pessoal na barreira
+ok 10 - titular pode excluir mesmo sem verificação, sem deixar conteúdo pessoal na barreira
+  ---
+  duration_ms: 40.815833
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.696Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de09 error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# [2026-12-31T23:54:53.703Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de0a error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# [2026-12-31T23:54:53.711Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de0b error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'update' @ L37, false for 'update' @ L45
+# Subtest: conta em exclusão não pode ser recriada ou reativada por outro aparelho
+ok 11 - conta em exclusão não pode ser recriada ou reativada por outro aparelho
+  ---
+  duration_ms: 42.43975
+  type: 'test'
+  ...
+# [2026-12-31T23:54:53.727Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de0c error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# [2026-12-31T23:54:53.734Z]  @firebase/firestore: Firestore (13.5.0): GrpcConnection RPC 'Write' stream 0x6826de0d error. Code: 7 Message: 7 PERMISSION_DENIED:
+# false for 'create' @ L35, false for 'create' @ L45
+# Subtest: prazo da barreira não pode ser reduzido nem indefinido pelo cliente
+ok 12 - prazo da barreira não pode ser reduzido nem indefinido pelo cliente
+  ---
+  duration_ms: 23.154708
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1280.463625
+✔  Script exited successfully (code 0)
+i  emulators: Shutting down emulators.
+i  firestore: Stopping Firestore Emulator
+i  hub: Stopping emulator hub
+i  logging: Stopping Logging Emulator

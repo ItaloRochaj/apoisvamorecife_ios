@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-31T20:59:03.693053-03:00",
+  "snapshot": "a70feb585d3e24d6432f9aa8a3f952a919b423c2",
+  "scope": "validacao final da reorganizacao; codigo importado sem mudancas funcionais",
+  "swift": {
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 0,
+      "notRun": 0,
+      "passed": 11,
+      "skipped": 0,
+      "total": 11
+    },
+    "summary": "11 tests: 11 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+    "schemeName": "ExploreRecife",
+    "fullSummaryPath": "/var/folders/cn/rrlgqcrn68d2q5tqc78cm_x00000gn/T/ActionArtifacts/767490BD-5C04-45F6-BC8E-954B2ADED9BA/RunAllTests/F9A0ED68-DAE9-4F02-B9AD-16D02C1EAA98.txt",
+    "scope": "execucao real no workspace original; codigo igual ao snapshot importado; simulador descartavel"
+  },
+  "firestoreRules": {
+    "runnerExitCode": 0,
+    "tests": 12,
+    "pass": 12,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "authEmulator": {
+    "runnerExitCode": 0,
+    "scenarios": 8,
+    "includesGroupingTest": true,
+    "tests": 9,
+    "pass": 9,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "preflight": {
+    "localChecksPassed": true,
+    "appleValidationCompleted": false,
+    "uploadedToTestFlight": false
+  },
+  "limitations": [
+    "Sem teste de provedores OAuth reais ou entrega de emails externos.",
+    "Sem TestFlight, assinatura Apple ou aprovacao de loja.",
+    "Commits intermediarios sao importacoes logicas, nao versoes historicas recuperadas."
+  ],
+  "logSanitization": "Links de acao locais omitidos e espacos finais normalizados; contagens, erros esperados de testes negativos e resultados preservados.",
+  "codeAndResourcesUnchangedAgainstSnapshot": true,
+  "documentationValidation": {
+    "markdownFiles": 31,
+    "localReferencesChecked": 216,
+    "passed": true
+  }
+}

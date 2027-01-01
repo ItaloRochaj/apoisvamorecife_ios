@@ -1,0 +1,75 @@
+i  emulators: Starting emulators: auth
+i  emulators: Detected demo project ID "demo-apoisvamo-qa", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+i  Running script: node --test --test-reporter=tap auth-integracao.test.mjs
+TAP version 13
+# Subtest: fluxo local completo de cadastro, confirmação, recuperação e exclusão
+    # Subtest: cadastro cria conta não verificada e salva nome
+    ok 1 - cadastro cria conta não verificada e salva nome
+      ---
+      duration_ms: 117.606
+      type: 'test'
+      ...
+    # Subtest: cadastro duplicado é rejeitado
+    ok 2 - cadastro duplicado é rejeitado
+      ---
+      duration_ms: 3.2475
+      type: 'test'
+      ...
+[Link de acao do emulador omitido; nao houve email externo.]
+    # Subtest: confirmação local é emitida, aplicada e recarregada
+    ok 3 - confirmação local é emitida, aplicada e recarregada
+      ---
+      duration_ms: 32.884875
+      type: 'test'
+      ...
+    # Subtest: saída e novo login preservam identidade e confirmação
+    ok 4 - saída e novo login preservam identidade e confirmação
+      ---
+      duration_ms: 26.489166
+      type: 'test'
+      ...
+[Link de acao do emulador omitido; nao houve email externo.]
+    # Subtest: recuperação local permite definir senha nova
+    ok 5 - recuperação local permite definir senha nova
+      ---
+      duration_ms: 27.987625
+      type: 'test'
+      ...
+    # Subtest: conta B tem UID diferente e troca de login não mistura identidade
+    ok 6 - conta B tem UID diferente e troca de login não mistura identidade
+      ---
+      duration_ms: 3.707292
+      type: 'test'
+      ...
+    # Subtest: senha incorreta não autoriza reautenticação para exclusão
+    ok 7 - senha incorreta não autoriza reautenticação para exclusão
+      ---
+      duration_ms: 2.209084
+      type: 'test'
+      ...
+    # Subtest: exclusão após reautenticação remove A e preserva B
+    ok 8 - exclusão após reautenticação remove A e preserva B
+      ---
+      duration_ms: 26.649083
+      type: 'test'
+      ...
+    1..8
+ok 1 - fluxo local completo de cadastro, confirmação, recuperação e exclusão
+  ---
+  duration_ms: 241.821875
+  type: 'test'
+  ...
+1..1
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 306.202208
+✔  Script exited successfully (code 0)
+i  emulators: Shutting down emulators.
+i  auth: Stopping Authentication Emulator
+i  hub: Stopping emulator hub
+i  logging: Stopping Logging Emulator

@@ -47,3 +47,6 @@ O [README anterior](historico/README-estado-anterior.md) foi preservado para ras
 ## Histórico Git organizado
 
 [Mapa e proveniência](historico/MAPA_DOS_COMMITS.md), [manifesto das importações](historico/commits-organizados.json), [padrão de commits](gestao/PADRAO_DE_COMMITS.md) e [comparação do snapshot](evidencias/2026-12-31/comparacao-snapshot.json). A sequência foi reconstruída por assunto a partir do snapshot existente, sem fabricar versões antigas ou reescrever develop automaticamente.
+
+
+[Validação final da reorganização](evidencias/2026-12-31/historico-reorganizado/README.md): execução atual de Swift, regras, Auth e preflight, com resultados estruturados e limites.
